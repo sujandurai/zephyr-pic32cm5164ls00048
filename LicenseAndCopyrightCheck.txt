@@ -1,0 +1,2327 @@
+Check SPDX headers and copyright lines with the reuse Python API.
+
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/modules/hal_rpi_pico/uninit_data.ld
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/data_prepare_test.py
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/data_split_person_test.py
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/boards/litex_vexriscv.overlay
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/hello_world/src/output_handler.hpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/modules/openthread/platform/hdlc_interface.hpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/hello_world/src/output_handler.cpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/modules/hal_nxp/mcux/readme.md
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/hello_world/src/model.cpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:.gitignore
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/src/gesture_predictor.cpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/src/output_handler.cpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/hello_world/src/constants.c
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/data_split.py
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/data_split_person.py
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/data_split_test.py
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/src/magic_wand_model_data.cpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/nanopb/src/simple.options.in
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/src/assert.cpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/data_augmentation_test.py
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/tests/modules/nanopb/proto/simple.options
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/modules/hal_rpi_pico/timecritical.ld
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/renode/angle.data
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/data_load.py
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/src/main_functions.cpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/modules/segger/segger_rtt.ld
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/hello_world/src/constants.h
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/hello_world/src/assert.cpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/data_prepare.py
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/src/gesture_predictor.hpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/src/accelerometer_handler.hpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/tests/modules/nanopb/proto/sub/nested.options
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/hello_world/src/main_functions.cpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/src/constants.hpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/src/magic_wand_model_data.hpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/modules/openthread/platform/hdlc_interface.cpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/src/main_functions.hpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/train_test.py
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/nanopb/src/simple.proto
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/src/main.cpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/modules/openthread/platform/radio_spinel.cpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/hello_world/train/README.md
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/src/accelerometer_handler.cpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/hello_world/src/main_functions.h
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/data_augmentation.py
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/train.py
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/README.md
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/renode/circle.data
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/data_load_test.py
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/hello_world/src/main.c
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/hello_world/src/model.hpp
+Line:1
+ License missing:File has no SPDX-License-Identifier header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/src/output_handler.hpp
+Line:1
+ Copyright missing:File has no SPDX-FileCopyrightText header, consider adding one.
+File:zephyr/modules/hal_rpi_pico/uninit_data.ld
+Line:1
+ Copyright missing:File has no SPDX-FileCopyrightText header, consider adding one.
+File:zephyr/modules/segger/segger_rtt.ld
+Line:1
+ Copyright missing:File has no SPDX-FileCopyrightText header, consider adding one.
+File:zephyr/tests/modules/nanopb/proto/simple.options
+Line:1
+ Copyright missing:File has no SPDX-FileCopyrightText header, consider adding one.
+File:zephyr/samples/modules/nanopb/src/simple.options.in
+Line:1
+ Copyright missing:File has no SPDX-FileCopyrightText header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/README.md
+Line:1
+ Copyright missing:File has no SPDX-FileCopyrightText header, consider adding one.
+File:zephyr/samples/modules/nanopb/src/simple.proto
+Line:1
+ Copyright missing:File has no SPDX-FileCopyrightText header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/renode/circle.data
+Line:1
+ Copyright missing:File has no SPDX-FileCopyrightText header, consider adding one.
+File:zephyr/modules/hal_rpi_pico/timecritical.ld
+Line:1
+ Copyright missing:File has no SPDX-FileCopyrightText header, consider adding one.
+File:zephyr/tests/modules/nanopb/proto/sub/nested.options
+Line:1
+ Copyright missing:File has no SPDX-FileCopyrightText header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/magic_wand/renode/angle.data
+Line:1
+ Copyright missing:File has no SPDX-FileCopyrightText header, consider adding one.
+File:zephyr/modules/hal_nxp/mcux/readme.md
+Line:1
+ Copyright missing:File has no SPDX-FileCopyrightText header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/boards/numaker_m55m1.overlay
+Line:1
+ Copyright missing:File has no SPDX-FileCopyrightText header, consider adding one.
+File:.gitignore
+Line:1
+ Copyright missing:File has no SPDX-FileCopyrightText header, consider adding one.
+File:zephyr/samples/modules/tflite-micro/hello_world/train/README.md
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf54lm20a_cpuapp/config.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.cypress
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf54l15_cpuapp/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/include/tfm_read_ranges.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/soc/intel/intel_adsp/tools/cavstool.py
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/nanopb/proto/simple.proto
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/accelerometer_chart/boards/native_sim_native_64.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.microchip
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/Kconfig.input
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/lvgl_display_16bit.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/share/sysbuild/cmake/modules/sysbuild_snippets.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/lvgl_fs.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/sl_device_init_dcdc_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/uoscore/src/oscore_testvector_tests/oscore_test_vectors.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/mtb-template-cat1/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/ll/sl_bt_pawr_sync_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_bouffalolab/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/src/inference_process.cpp
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_rpi_pico/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hostap/src/hapd_main.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/boards/kit_pse84_eval_pse846gps2dbzc4a_m55.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/share/sysbuild/cmake/modules/sysbuild_extensions.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/tests.yaml
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/nanopb/proto/complex.proto
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/lvgl_zephyr_osal.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/boards.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/interface/interface.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/ironside/se/include/ironside_zephyr/se/dvfs.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/stm32n6570_dk.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/cmsis_6/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/fatfs/zfs_diskio.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/include/RTE_Device.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/nrf_wifi/bus/rpu_hw_if.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/nrf_wifi/os/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/west.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_bouffalolab/shim/wifi/wl80211_rtos_port.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf7120_cpuapp/config.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/imx/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf9160/ns/cpuarch_ns.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/unittest.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/linker.ld
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.atmel
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/accelerometer_chart/boards/native_sim.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/ironside/se/include/ironside_zephyr/se/glue_impl.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.syst
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/accelerometer_chart/tests.yaml
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/input/lvgl_button_input.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/lvgl_shell.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/ameba/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/src/models/keyword_spotting_cnn_small_int8/model.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/accelerometer_chart/boards/native_sim_native_64.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/s32/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/FindBabbleSim.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/nanopb/src/main.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/mcux/mcux-sdk-ng/middleware/bt_controller/hci_nxp_sco.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/nanopb/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrf_802154/serialization/platform/nrf_802154_spinel_log.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/thread/mask.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/Findarmclang.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/liblc3/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfx/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/src/blob_stubs.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/sleep.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/include/lvgl_encoder_input.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/screen_transparency/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/ironside/se/scripts/periphconf/__init__.py
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/tf-m/regression/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/alarm_milli.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/mtb-pdl-cat2/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/thread/pin.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/thread/list.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_st/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/cmsis_6/cmsis_core_m.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/subsys/llext/modules/src/hello_world_ext.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/chre/tests.yaml
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/src/models/keyword_spotting_cnn_small_int8/input.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_afbr/platform_nvm.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/magic_wand/renode/litex-vexriscv-tflite.resc
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrf_802154/sl_opensource/platform/nrf_802154_clock_zephyr.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/uedx24320028e_wb_a_procpu.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/ironside/se/scripts/gen_periphconf_entries.py
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrf-regtool/nrf-regtoolConfigVersion.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/lvgl_display.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/qemu_x86.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lora-basics-modem/smtc_modem_hal/smtc_modem_hal.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/shell.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/littlefs/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm.ps
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hostap/src/supp_events.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/ameba/os_wrapper/os_wrapper_semaphore.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_rpi_pico/pico/version.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/s32/Kconfig.nxp_s32
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lora-basics-modem/sx127x.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrf-regtool/nrf-regtoolConfig.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_afbr/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/input/lvgl_common_input.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/mbedtls/Kconfig.tf-psa-crypto
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_sifli/rtconfig.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfs/nrfs_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/entropy.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_afbr/platform_malloc.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/tf-m/regression/tests.yaml
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/abstraction-rtos/source/COMPONENT_ZEPHYR/cyabs_rtos_zephyr.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/nanopb/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/gecko/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/boards/mps3_corstone300_fvp.sram_only.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/boards/mps4_corstone320_fvp.sram_only.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.telink
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_bouffalolab/src/bl60x/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_bouffalolab/shim/wifi/wl80211_port.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/rpi_4b.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.renesas
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfs/dvfs/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/settings.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/extensions.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/percepio/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hostap/src/supp_main.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/mbedtls/legacy_support.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/modules.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/wiseconnect/nwp_fw_version.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/native_sim_native_64.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/percepio/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/st25dv_mb1283_disco.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf54lm20a_cpuapp/cpuarch.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_ethos_u/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_sifli/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/bless/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/input/lvgl_keypad_input.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/platform.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/nanopb/lib/lib.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/Kconfig.shell
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/mbedtls/zephyr_init.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/loramac-node/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/bee/osif/common/osif_zephyr_impl.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/boards/numaker_m55m1.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/alarm_counter.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/openthread.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/fatfs/zfs_diskio.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/include/lvgl_common_input.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.stm32
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf54lm20a_cpuapp/ns/cpuarch_ns.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hostap/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/src/main.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/tf-m/regression/prj.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/chre/src/echoapp.cpp
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf54lm20b_cpuapp/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/mcux/mcux-sdk-ng/device/device.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/screen_transparency/tests.yaml
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/src/sl_memory_manager_pool_shim.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/dhara/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/configuration_files.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/FindScaTools.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfx/nrfx_reserved_resources.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/spi.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/include/openthread.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/zephyr_module.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.nuvoton
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/cmsis-dsp/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/accelerometer_chart/boards/native_sim.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/tf-m/regression/src/main.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/boards/mps3_corstone300_fvp.ta.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/multi_display/boards/native_sim_native_64.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/subsys/llext/modules/src/main_module.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/mcux/mcux-sdk-ng/middleware/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_bouffalolab/src/bl70xl/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/include/lvgl_fs.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/dhcp6_pd.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/trel.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/core-lib/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/btstack-integration/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/acpica/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/bee/osif/common/osif_zephyr.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/FindLlvmLld.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/littlefs/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hostap/src/hapd_events.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/qemu_cortex_a53.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf54lm20a_cpuapp/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/thread/unwind.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_rpi_pico/bootloader/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/mcux/mcux-sdk-ng/middleware/usb_host_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf54l10_cpuapp/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf54l15_cpuapp/cpuarch.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/serial-memory/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf7120_cpuapp/ns/cpuarch_ns.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/cmsis_6/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/openthread-core-zephyr-config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/sl_rail_util_pa_tables_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/magic_wand/boards/litex_vexriscv.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/pre_dt.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/mbedtls/configs/config-mbedtls.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/lvgl.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/share/sysbuild/images/bootloader/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfs/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/uart.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/wiseconnect/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/src/zephyr_tfm_log.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/ironside/se/uicr.ld
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/ameba/os_wrapper/os_wrapper_task.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/nanopb/src/main.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/ll/sl_bt_resolving_list_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/ameba/os_wrapper/os_wrapper_queue.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hostap/src/supp_api.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_gigadevice/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfs/backends/nrfs_backend_ipc_service.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/mbedtls/include/zephyr_mbedtls_priv.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/src/ethosu_pmu_monitor.cpp
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/dhara/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/nrf_wifi/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/nrf_wifi/bus/spi_if.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/mbedtls/configs/config-psa.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/src/reboot.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf5340_cpuapp/ns/cpuarch_ns.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hostap/src/hapd_events.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/prj.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/ek_ra8p1_r7ka8p1kflcac_cm85.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/nanopb/lib/lib.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/mtb-srf/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/abstraction-rtos/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/FindDeprecated.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_afbr/platform_irq.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/subsys/llext/modules/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-a/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf54l10_cpuapp/ns/cpuarch_ns.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf9120/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.open-amp
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/cmsis_6/cmsis_core_m_defaults.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/src/sl_btctrl_hci_reset_shim.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.rpmsg-lite
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/lvgl_mem.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_wch/hal_ch32fun.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/segger/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf5340_cpuapp/config.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf9160/cpuarch.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/FindZephyr-sdk.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/soc/aspeed/ast10x0/tools/gen_uart_booting_image.py
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/ameba/os_wrapper/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/heap.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/include/lvgl_zephyr_osal.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/loramac-node/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/uedx32480035e_wb_a_procpu.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/mbedtls/Kconfig.psa.auto
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/FindCcache.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/mcux/mcux-sdk-ng/middleware/middleware.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/mbedtls/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/subsys/llext/modules/src/main_builtin.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf9160/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/qemu_riscv64.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_bouffalolab/shim/freertos_shim.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_sifli/ipc_os_port.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/accelerometer_chart/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/nrf_wifi/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/subsys/llext/modules/tests.yaml
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/ironside/se/ironside_support_dir.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_sifli/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/ll/sl_bluetooth_connection_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/multi_display/prj.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/mimxrt1060_evk.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_wch/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/src/models/keyword_spotting_cnn_small_int8/output.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/include/lv_conf.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/nrf_wifi/bus/spi_nor.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/mimxrt1170_evk_mimxrt1176_cm7_A.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/Kconfig.nrf_regtool
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/fatfs/zfs_ffsystem.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/ll/sl_btctrl_phy_support_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_sifli/hal.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/boards/mps4_corstone320_fvp.dedicated_sram.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf9120/cpuarch.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_bouffalolab/shim/btblecontroller_port_os.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/bee/Kconfig.bee
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/chre/prj.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/nanopb/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/zyclictest_service.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/thread/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/ameba/os_wrapper/os_wrapper_time.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/uoscore-uedhoc/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrf_802154/serialization/platform/nrf_802154_serialization_crit_sect.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/zephyr-ifx-cycfg/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/share/sysbuild/cmake/modules/sysbuild_images.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/include/lvgl_display.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_ambiq/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/uoscore/src/oscore_testvector_tests/oscore_tests.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/cycles.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf7120_cpuapp/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_bouffalolab/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/nrf_wifi/bus/device.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/linker/code_classification_text.ld
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf5340_cpuapp/cpuarch.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/include/tfm_ioctl_api.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/share/sysbuild/images/bootloader/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/mcux/mcux-sdk-ng/drivers/drivers.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lora-basics-modem/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/abstraction-rtos/include/COMPONENT_ZEPHYR/cyabs_rtos_impl.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/mcux/mcux-sdk-ng/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/mcux/Kconfig.mcux
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.sysbuild
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/gecko/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_bouffalolab/shim/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/tests.yaml
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrf_802154/serialization/platform/nrf_802154_spinel_backend_ipc.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.libmetal
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/screen_transparency/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.infineon
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/diag.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/mbedtls/Kconfig.ciphersuites
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/hello_world/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/mtb-template-pse8xxgp/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_bouffalolab/shim/wifi/blob_stubs.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/cmsis-nn/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/device_service.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/zephyr_default.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/generated_file_directories.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfs/dvfs/ld_dvfs_handler.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hostap/src/wpa_cli.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/src/sl_memory_manager_shim.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hostap/src/supp_main.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lora-basics-modem/sx126x.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/screen_transparency/src/main.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/ironside/se/glue.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.rust
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/sl_rail_util_rf_path_switch_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/yaml.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/mbedtls/include/mbedtls_init.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/wifi/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/mcux/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/version.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/ns/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfx/nrfx_glue.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_tdk/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/mcux/mcux-sdk-ng/middleware/Kconfig.multicore
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/FindTargetTools.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/src/inference_process.hpp
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/nrf_wifi/os/work.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/mtb-pdl-cat2/include/cy_device_headers.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hostap/src/hapd_main.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.wurthelektronik
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/qemu_x86.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/sl_clock_manager_oscillator_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf54l15_cpuapp/config.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/cmsis/cmsis_core_a_r.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/chre/src/main.cpp
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/kernel_shell.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/dts.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/native_sim.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_wch/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrf_802154/sl_opensource/platform/nrf_802154_irq_zephyr.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/mbedtls/Kconfig.deprecated
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/uoscore/tests.yaml
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/panic.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/kconfig.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/lora-basics-modem/porting_tests/prj.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf54l10_cpuapp/config.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/ll/sl_bt_accept_list_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/cat1cm0p/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/kernel.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/nrf_wifi/bus/qspi_if.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/ll/sl_bluetooth_cs_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/chre/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfs/dvfs/ld_dvfs_handler.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/Kconfig.memory
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/alarm_micro.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/tflite-micro/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/sl_rail_util_pa_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/mcux/mcux-sdk-ng/fixup.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/accelerometer_chart/prj.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/app_version_service.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-a/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/boards/kit_pse84_eval_pse846gps2dbzc4a_m55.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/qemu_cortex_a53.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_bouffalolab/shim/wifi/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_bouffalolab/src/bl70x/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/nanopb/proto/sub/nested.proto
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/ironside/se/call.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/multi_display/app.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/mcux/mcux-sdk-ng/middleware/usb_device_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/btstack-integration/w_bt_firmware_controller.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf9160/config.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/hello_world/prj.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/fatfs/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/ll/sl_bluetooth_periodic_sync_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_ethos_u/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/lora-basics-modem/porting_tests/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.picolibc
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/m5stack_cores3_procpu_se.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/share/sysbuild/cmake/modules/native_simulator_sb_extensions.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.mcuboot
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfx/nrfx_zephyr_utils.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/nrf_wifi/os/shim.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hostap/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/nrf_wifi/os/shim.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/nrf_wifi/os/timer.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/share/sysbuild/cmake/modules/sysbuild_merged_hex.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfx/mdk_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/nrf_wifi/bus/spi_if.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_ambiq/Kconfig.hal
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/sl_rail_util_sequencer_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/input/lvgl_pointer_input.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/openthread_utils.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/soc/renesas/ra/tools/gen_rpd.py
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/bee/osif/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/ll/sl_bt_periodic_advertiser_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.chre
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/sl_clock_manager_tree_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/cmsis/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/uoscore-uedhoc/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/boards/kit_pse84_ai_pse846gps2dbzc4a_m55.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/FindHostTools.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/nrf_wifi/bus/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/multi_display/boards/native_sim_native_64.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/mbedtls/Kconfig.psa.logic
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrf_802154/radio/platform/nrf_802154_random_zephyr.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/subsys/llext/modules/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf54lm20b_cpuapp/ns/cpuarch_ns.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrf_802154/nrf_802154_assert_handler.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/magic_wand/renode/litex-vexriscv-tflite.repl
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_rpi_pico/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/share/sysbuild/cmake/modules/sysbuild_root.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/ek_ra8d2_r7ka8d2kflcac_cm85.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf5340_cpuapp/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/soc/intel/intel_adsp/tools/cavstwist.sh
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/ll/sl_bt_power_control_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/mcux/mcux-sdk/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/src/sl_interrupt_manager_shim.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/mbedtls/debug.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfx/nrfx_glue.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/mtb-ipc/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/mcux/mcux-sdk-ng/middleware/connectivity_framework.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/accelerometer_chart/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/include/lvgl_support.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_gigadevice/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/thread/suspend.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/bee/osif/rtl8752h/osif_zephyr_patch.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.eos_s3
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/boards/ek_ra8p1_r7ka8p1kflcac_cm85.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/ameba/os_wrapper/os_wrapper_timer.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/nanopb/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/tflite-micro/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfs/dvfs/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/bee/osif/rtl87x2g/osif_zephyr_patch.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfx/nrfx_kconfig.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_afbr/platform_timer.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/include/lvgl_mem.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/ironside/se/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/linker/code_classification_ramfunc.ld
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/ironside/se/scripts/periphconf/builder.py
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/magic_wand/tests.yaml
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/git.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.vega
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_bouffalolab/src/bl61x/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/screen_transparency/boards/m5stack_cores3_procpu_se.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/snippets.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_afbr/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/libsbc/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/fatfs/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/hwm_v2.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_afbr/platform_print.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/include/lvgl_pointer_input.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/wiseconnect/nwp_fw_version.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/ameba/os_wrapper/os_wrapper_mutex.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.simplelink
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/FindGnuLd.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/multi_display/src/main.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/src/blob_stubs_module.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/src/tfm_hal_platform.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/mbedtls/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/kernel_shell.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/include/lvgl_zephyr.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/cmsis-dsp/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/cmsis_dsp/moving_average/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/Kconfig.features
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfs/dvfs/ld_dvfs.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/libsbc/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/magic_wand/prj.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/cmsis_6/cmsis_core.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/uoscore/prj.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/mimxrt700_evk_mimxrt798s_cm33_cpu0.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/messagepool.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/FindoneApi.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/mcux/mcux-sdk-ng/middleware/multicore.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/lvgl_display_32bit.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf54l10_cpuapp/cpuarch.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/FindThreads.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_ambiq/Kconfig.components
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/include/lvgl_button_input.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/platform-zephyr.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/wiseconnect/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/multi_display/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hostap/src/supp_events.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_afbr/platform_s2pi.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/boards/kit_pse84_ai_pse846gps2dbzc4a_m55.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf9120/config.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/ameba/os_wrapper/os_wrapper_critical.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/cmsis/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/soc/intel/intel_adsp/tools/remote-fw-service.py
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/mcux/mcux-sdk-ng/basic.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/reboot.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfs/dvfs/ld_dvfs.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/ironside/se/include/ironside_zephyr/se/uicr_periphconf.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/Kconfig.thread
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/soc/intel/intel_adsp/tools/cavstool_client.py
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/mdns_socket.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/ameba/Kconfig.ameba
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/date_service.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/infineon_kconfig.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf54l15_cpuapp/ns/cpuarch_ns.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/ll/sl_btctrl_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_rpi_pico/pico/config_autogen.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/ble.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/boards/ek_ra8p1_r7ka8p1kflcac_cm33.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/mbedtls/configs/config-tf-psa-crypto.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/udp.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/nrf_wifi/bus/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_afbr/platform_misc.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/thread/stacks.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/shields.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/border_agent.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/multi_display/tests.yaml
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrf_802154/serialization/platform/nrf_802154_init_net.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/version.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfx/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/segger/SEGGER_RTT_zephyr.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/segger/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/devmem_service.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/native_sim_native_64.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/prj.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/thread/resume.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/boards/mps3_corstone300_fvp.dedicated_sram.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/basic_settings.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/soc.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/crypto_psa.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/cmsis_dsp/moving_average/src/main.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/subsys/llext/modules/prj.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf54lm20b_cpuapp/cpuarch.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lora-basics-modem/smtc_modem_hal/smtc_modem_hal_ext.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/mtb-pdl-cat1/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/mtb-hal-cat1/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/root.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.mspm0
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfx/nrfx_log.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/include/tfm_peripherals_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_wch/funconfig.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf7120_cpuapp/cpuarch.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/nrf_wifi/os/work.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/fatfs/zephyr_fatfs_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfs/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/nanopb/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/native_sim.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/liblc3/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/serial-flash/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/radio.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/zcbor/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/ll/sl_bluetooth_advertiser_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/lvgl_display_24bit.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/infra_if.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/chre/include/apps.hpp
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/nanopb/nanopb.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/mcux/hwmv1.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/cmsis/cmsis_core.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm.crypto
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/tf-m/regression/boards/nucleo_l552ze_q_stm32l552xx_ns.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/mtb-dsl-pse8xxgp/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/imx/Kconfig.imx
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/python.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/lora-basics-modem/porting_tests/boards/nrf52840dk_nrf52840.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf54lm20b_cpuapp/config.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/mbedtls/create_psa_files.py
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/mbedtls/zephyr_entropy.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/qemu_riscv64.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/tf-m/regression/boards/max32657evkit_max32657_ns.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/nanopb/prj.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/include/openthread_utils.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrf_802154/serialization/platform/nrf_802154_spinel_response_notifier.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/nanopb/tests.yaml
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/soc/intel/intel_adsp/tools/acetool.py
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/nrf_wifi/os/timer.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrf_802154/sl_opensource/platform/nrf_802154_temperature_zephyr.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/magic_wand/renode/litex-vexriscv-tflite.robot
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/cmsis_dsp/moving_average/tests.yaml
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/mimxrt595_evk_mimxrt595s_cm33.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm.partitions
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/nanopb/tests.yaml
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/doc.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/thread/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/dns_upstream_resolver.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/share/sysbuild/cmake/modules/sysbuild_default.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/nanopb/prj.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/logging.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/uoscore/src/main.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrf_802154/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/psa/GNUARM.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/arch.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/input/lvgl_encoder_input.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/include/util/array.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/include/lvgl_input_device.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/nrf9120/ns/cpuarch_ns.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/mcux/mcux-sdk-ng/components/components.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/multi_display/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/lora-basics-modem/porting_tests/src/main.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.xtensa
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfs/backends/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/bee/osif/common/osif_zephyr_impl.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/thread/kill.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hostap/src/hapd_api.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/user_cache.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/misc.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/openthread/platform/memory.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/hello_world/tests.yaml
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/ameba/os_wrapper/os_wrapper_memory.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/mbedtls/shell.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/qemu_cortex_a72.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/ironside/se/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/uoscore/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/cmake/modules/FindDtc.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/boards/mps4_corstone320_fvp.ta.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/mtb-template-cat2/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfs/backends/nrfs_backend_ipc_service.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/tf-m/regression/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lora-basics-modem/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/boards/ek_ra8p1_r7ka8p1kflcac_cm85.overlay
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/lvgl_display_mono.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfx/nrfx_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.esp32
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/cmsis_dsp/moving_average/prj.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrf_802154/include/nrf_802154_assert_zephyr.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/uptime.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/log-level.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hostap/src/supp_api.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/magic_wand/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/lvgl_display_8bit.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/lvgl/include/lvgl_keypad_input.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/nanopb/lib/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/cmsis-nn/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/Kconfig.intel
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/share/sysbuild/cmake/modules/sysbuild_kconfig.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/ll/sl_bt_pawr_advertiser_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hostap/src/hapd_api.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nxp/mcux/mcux-sdk-ng/middleware/bluetooth_controller.cmake
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/accelerometer_chart/src/main.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/si32/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_infineon/whd-expansion/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/screen_transparency/prj.conf
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/src/tfm_platform_system.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/Kconfig
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/acpica/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/ll/sl_bluetooth.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/ironside/se/dvfs.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_realtek/bee/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/trusted-firmware-m/nordic/include/device_cfg.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/zcbor/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/subsys/shell/modules/kernel_service/thread/thread.c
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/simplicity_sdk/config/ll/sl_btctrl_scheduler_priority_config.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/src/main.cpp
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/cmsis/cmsis_core_a_r_ext.h
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_silabs/CMakeLists.txt
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/mbedtls/Kconfig.mbedtls
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/tests/modules/lora-basics-modem/porting_tests/tests.yaml
+Line:1
+ License may not be allowed:License file for 'Apache-2.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/hal_nordic/nrfx/Kconfig.logging
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/index.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/multi_display/README.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/cmsis_dsp/cmsis_dsp.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/nanopb/README.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflite-micro.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/doc/develop/tools/coccinelle.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/accelerometer_chart/README.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/cmsis_dsp/moving_average/README.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/README.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/doc/develop/tools/kapa_ai.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/doc/develop/tools/index.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/doc/develop/tools/clion.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/screen_transparency/README.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/demos/README.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/magic_wand/README.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/doc/develop/tools/workbench_for_zephyr.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/doc/develop/tools/stm32cubeide.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/subsys/llext/modules/README.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/doc/develop/tools/vscode.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/tflite-micro/hello_world/README.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/chre/README.rst
+Line:1
+ License may not be allowed:License file for 'CC-BY-4.0' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/samples/modules/lvgl/lvgl.rst
+Line:1
+ License may not be allowed:License file for 'BSD-3-Clause' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/littlefs/zephyr_lfs_crc.c
+Line:1
+ License may not be allowed:License file for 'BSD-3-Clause' not found in /LICENSES. Please check https://docs.zephyrproject.org/latest/contribute/guidelines.html#components-using-other-licenses.
+File:zephyr/modules/littlefs/zephyr_lfs_config.h
+Line:1

@@ -30,25 +30,24 @@
 #ifndef _PIC32C_H_
 #define _PIC32C_H_
 
-#if   defined(__PIC32CM1216LS00032__) || defined(__PIC32CM1216LS00032__)
+#if   defined(__PIC32CM1216LS00032__)
   #include "pic32cm1216ls00032.h"
-#elif defined(__PIC32CM1216LS00048__) || defined(__PIC32CM1216LS00048__)
+#elif defined(__PIC32CM1216LS00048__)
   #include "pic32cm1216ls00048.h"
-#elif defined(__PIC32CM2532LS00048__) || defined(__PIC32CM2532LS00048__)
+#elif defined(__PIC32CM2532LS00048__)
   #include "pic32cm2532ls00048.h"
-#elif defined(__PIC32CM2532LS00064__) || defined(__PIC32CM2532LS00064__)
+#elif defined(__PIC32CM2532LS00064__)
   #include "pic32cm2532ls00064.h"
-#elif defined(__PIC32CM2532LS00100__) || defined(__PIC32CM2532LS00100__)
+#elif defined(__PIC32CM2532LS00100__)
   #include "pic32cm2532ls00100.h"
-#elif defined(__PIC32CM5164LS00048__) || defined(__PIC32CM5164LS00048__)
+#elif defined(__PIC32CM5164LS00048__)
   #include "pic32cm5164ls00048.h"
-#elif defined(__PIC32CM5164LS00064__) || defined(__PIC32CM5164LS00064__)
+#elif defined(__PIC32CM5164LS00064__)
   #include "pic32cm5164ls00064.h"
-#elif defined(__PIC32CM5164LS00100__) || defined(__PIC32CM5164LS00100__)
+#elif defined(__PIC32CM5164LS00100__)
   #include "pic32cm5164ls00100.h"
 #else
   #error Library does not support the specified device
 #endif
 
 #endif /* _PIC32C_H_ */
-

@@ -1,0 +1,20 @@
+No binary files allowed.
+
+ Binary file not allowed: zephyr/doc/develop/tools/img/clion_cmakeprofile.webp
+ Binary file not allowed: zephyr/doc/develop/tools/img/clion_debug_threads.webp
+ Binary file not allowed: zephyr/doc/develop/tools/img/clion_gdbserverconfig.webp
+ Binary file not allowed: zephyr/doc/develop/tools/img/clion_segger_settings.webp
+ Binary file not allowed: zephyr/doc/develop/tools/img/clion_toolchain_mingw.webp
+ Binary file not allowed: zephyr/doc/develop/tools/img/stm32cube_add_include.webp
+ Binary file not allowed: zephyr/doc/develop/tools/img/stm32cube_autoconf_h.webp
+ Binary file not allowed: zephyr/doc/develop/tools/img/stm32cube_import_project.webp
+ Binary file not allowed: zephyr/doc/develop/tools/img/stm32cube_menu_import.webp
+ Binary file not allowed: zephyr/doc/develop/tools/img/stm32cube_new_cmake.webp
+ Binary file not allowed: zephyr/doc/develop/tools/img/stm32cube_preprocessor_include.webp
+ Binary file not allowed: zephyr/doc/develop/tools/img/stm32cube_project_properties.webp
+ Binary file not allowed: zephyr/doc/develop/tools/img/workbench_for_zephyr_application.webp
+ Binary file not allowed: zephyr/doc/develop/tools/img/workbench_for_zephyr_debug_manager.webp
+ Binary file not allowed: zephyr/doc/develop/tools/img/workbench_for_zephyr_install_host_tools.webp
+ Binary file not allowed: zephyr/doc/develop/tools/img/workbench_for_zephyr_west_workspace.webp
+ Binary file not allowed: zephyr/samples/modules/tflite-micro/hello_world/images/model_architecture.png
+ Binary file not allowed: zephyr/samples/modules/tflite-micro/magic_wand/train/netmodels/CNN/weights.h5

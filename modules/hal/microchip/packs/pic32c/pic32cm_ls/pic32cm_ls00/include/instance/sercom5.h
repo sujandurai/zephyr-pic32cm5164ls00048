@@ -3,20 +3,19 @@
  *
  * Copyright (c) 2023 Microchip Technology Inc. and its subsidiaries.
  *
- * Subject to your compliance with these terms, you may use Microchip software and any derivatives
- * exclusively with Microchip products. It is your responsibility to comply with third party license
- * terms applicable to your use of third party software (including open source software) that may
- * accompany Microchip software.
+ * SPDX-License-Identifier: Apache-2.0
  *
- * THIS SOFTWARE IS SUPPLIED BY MICROCHIP "AS IS". NO WARRANTIES, WHETHER EXPRESS, IMPLIED OR STATUTORY,
- * APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIED WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND
- * FITNESS FOR A PARTICULAR PURPOSE.
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
  *
- * IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE, INCIDENTAL OR CONSEQUENTIAL
- * LOSS, DAMAGE, COST OR EXPENSE OF ANY KIND WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF
- * MICROCHIP HAS BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THE FULLEST EXTENT
- * ALLOWED BY LAW, MICROCHIP'S TOTAL LIABILITY ON ALL CLAIMS IN ANY WAY RELATED TO THIS SOFTWARE WILL NOT
- * EXCEED THE AMOUNT OF FEES, IF ANY, THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.
+ *   http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
  *
  */
 
@@ -33,15 +32,15 @@
 #define SERCOM5_FIFO_IMPLEMENTED                 (1)        /* FIFO Rx/Tx implemented? */
 #define SERCOM5_FIFO_SIZE                        (8)        /* Rx-Tx FIFO size in bytes */
 #define SERCOM5_FSYNC_IMPLEMENTED                (0)        /* SPI Frame Synch mode implemented? */
-#define SERCOM5_GCLK_ID_CORE                     (22)       
-#define SERCOM5_GCLK_ID_SLOW                     (16)       
+#define SERCOM5_GCLK_ID_CORE                     (22)
+#define SERCOM5_GCLK_ID_SLOW                     (16)
 #define SERCOM5_I2C_0_INT_SRC                    (51)       /* I2C 0 Interrupt */
 #define SERCOM5_I2C_1_INT_SRC                    (52)       /* I2C 1 Interrupt */
 #define SERCOM5_I2C_2_INT_SRC                    (53)       /* I2C 2 Interrupt */
 #define SERCOM5_I2C_3_INT_SRC                    (54)       /* I2C 3 Interrupt */
 #define SERCOM5_INSTANCE_ID                      (70)       /* Instance index for SERCOM5 */
-#define SERCOM5_INT_MSB                          (6)        
-#define SERCOM5_PMSB                             (3)        
+#define SERCOM5_INT_MSB                          (6)
+#define SERCOM5_PMSB                             (3)
 #define SERCOM5_SPI                              (1)        /* SPI mode implemented? */
 #define SERCOM5_SPI_ERROR_INT_SRC                (54)       /* SPI ERROR Interrupt */
 #define SERCOM5_SPI_RX_INT_SRC                   (53)       /* SPI RX Interrupt */

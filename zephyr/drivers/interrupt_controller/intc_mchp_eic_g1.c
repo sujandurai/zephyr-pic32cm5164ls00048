@@ -36,6 +36,7 @@ LOG_MODULE_REGISTER(intc_mchp_eic_g1, CONFIG_INTC_LOG_LEVEL);
 /* finds out the trig type bit position inside the configX register*/
 #define EIC_TRIG_TYPE_BIT_POS(eic_line)                                                            \
 	(NUM_OF_BITS_FOR_EACH_LINE * EIC_CONFIG_EIC_LINE_OFFSET(eic_line))
+#if !defined(CONFIG_SOC_SERIES_PIC32CM_LS00)
 /* Port A */
 #define PORTA_UNSUPPORTED_PINS DT_INST_PROP(0, porta_unsupported_pins)
 
@@ -61,6 +62,7 @@ LOG_MODULE_REGISTER(intc_mchp_eic_g1, CONFIG_INTC_LOG_LEVEL);
 #define PORTD_SPECIAL_PINS_2_OFFSET DT_INST_PROP_BY_IDX(0, portd_special_pins_2, 1)
 
 #define EIC_LINES_PER_PORT 16
+#endif
 
 #define TIMEOUT_VALUE_US 1000
 #define DELAY_US         2
@@ -109,6 +111,35 @@ struct eic_mchp_dev_data {
 	uint32_t lock;
 };
 
+#if defined(CONFIG_SOC_SERIES_PIC32CM_LS00)
+static const uint8_t pic32cm_ls_eic_table[2][32] = {
+	/* PORT A */
+	[MCHP_PORT_ID0] = {
+		[0] = 0,   [1] = 1,   [2] = 2,   [3] = 3,
+		[4] = 4,   [5] = 5,   [6] = 6,   [7] = 7,
+		[8] = INTC_LINE_FREE /* PA08 is NMI */,
+		[9] = 0,   [10] = 1,  [11] = 2,  [12] = 12,
+		[13] = 13, [14] = 3,  [15] = 4,  [16] = 5,
+		[17] = 6,  [18] = 7,  [19] = 0,  [20] = 4,
+		[21] = 5,  [22] = 1,  [23] = 2 /* PA23 SW0 Button */, [24] = 3,
+		[25] = 4,  [26] = INTC_LINE_FREE, [27] = INTC_LINE_FREE,
+		[28] = INTC_LINE_FREE, [29] = INTC_LINE_FREE,
+		[30] = 6,  [31] = 7,
+	},
+	/* PORT B */
+	[MCHP_PORT_ID1] = {
+		[0] = INTC_LINE_FREE,  [1] = INTC_LINE_FREE,  [2] = 2,   [3] = 3,
+		[4] = INTC_LINE_FREE,  [5] = INTC_LINE_FREE,  [6] = INTC_LINE_FREE,  [7] = INTC_LINE_FREE,
+		[8] = 8,   [9] = 9,    [10] = INTC_LINE_FREE, [11] = INTC_LINE_FREE,
+		[12] = INTC_LINE_FREE, [13] = INTC_LINE_FREE, [14] = INTC_LINE_FREE, [15] = INTC_LINE_FREE,
+		[16] = INTC_LINE_FREE, [17] = INTC_LINE_FREE, [18] = INTC_LINE_FREE, [19] = INTC_LINE_FREE,
+		[20] = INTC_LINE_FREE, [21] = INTC_LINE_FREE, [22] = 6,   [23] = 7,
+		[24] = INTC_LINE_FREE, [25] = INTC_LINE_FREE, [26] = INTC_LINE_FREE, [27] = INTC_LINE_FREE,
+		[28] = INTC_LINE_FREE, [29] = INTC_LINE_FREE, [30] = INTC_LINE_FREE, [31] = INTC_LINE_FREE,
+	}
+};
+#endif
+
 /**
  * Find the EIC (External Interrupt Controller) line corresponding to a given port and pin.
  *
@@ -121,6 +152,13 @@ struct eic_mchp_dev_data {
  */
 uint8_t find_eic_line_from_pin(int port, int pin)
 {
+#if defined(CONFIG_SOC_SERIES_PIC32CM_LS00)
+	if (port >= 2 || pin >= 32) {
+		LOG_ERR("Unsupported port id %d or pin %d provided", port, pin);
+		return INTC_LINE_FREE;
+	}
+	return pic32cm_ls_eic_table[port][pin];
+#else
 	uint8_t eic_line = pin % EIC_LINES_PER_PORT;
 	uint32_t pin_mask = BIT(pin);
 
@@ -161,6 +199,7 @@ uint8_t find_eic_line_from_pin(int port, int pin)
 	}
 
 	return eic_line;
+#endif
 }
 
 static inline void eic_sync_wait(eic_registers_t *eic_reg)
@@ -316,7 +355,7 @@ int eic_mchp_config_interrupt(struct eic_config_params *eic_pin_config)
  * register is calculated and written into the respective config
  * register
  */
-#ifdef CONFIG_SOC_FAMILY_MICROCHIP_PIC32CX_SG
+#if defined(CONFIG_SOC_FAMILY_MICROCHIP_PIC32CX_SG) || defined(CONFIG_SOC_SERIES_PIC32CM_LS00)
 	if (EIC_CONFIG_REG_IDX(eic_line) == 0) {
 		eic_cfg->regs->EIC_CONFIG0 &=
 			~(EIC_CONFIG_EIC_LINE_MSK << EIC_TRIG_TYPE_BIT_POS(eic_line));

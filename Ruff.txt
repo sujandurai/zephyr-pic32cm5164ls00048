@@ -1,0 +1,98 @@
+Check python files with ruff.
+
+ Python lint error (F401) see https://docs.astral.sh/ruff/rules/unused-import :`os` imported but unused
+File:/home/sujan/zephyrproject/generate_pdf_report.py
+Line:7
+Column:8
+EndLine:7
+EndColumn:10
+ Python lint error (F401) see https://docs.astral.sh/ruff/rules/unused-import :`sys` imported but unused
+File:/home/sujan/zephyrproject/generate_pdf_report.py
+Line:8
+Column:8
+EndLine:8
+EndColumn:11
+ Python lint error (F841) see https://docs.astral.sh/ruff/rules/unused-variable :Local variable `start_page_obj_num` is assigned to but never used
+File:/home/sujan/zephyrproject/generate_pdf_report.py
+Line:140
+Column:9
+EndLine:140
+EndColumn:27
+ Python lint error (F541) see https://docs.astral.sh/ruff/rules/f-string-missing-placeholders :f-string without any placeholders
+File:/home/sujan/zephyrproject/generate_pdf_report.py
+Line:172
+Column:13
+EndLine:172
+EndColumn:94
+ Python lint error (F541) see https://docs.astral.sh/ruff/rules/f-string-missing-placeholders :f-string without any placeholders
+File:/home/sujan/zephyrproject/generate_pdf_report.py
+Line:173
+Column:13
+EndLine:173
+EndColumn:52
+ Python lint error (F541) see https://docs.astral.sh/ruff/rules/f-string-missing-placeholders :f-string without any placeholders
+File:/home/sujan/zephyrproject/generate_pdf_report.py
+Line:174
+Column:13
+EndLine:174
+EndColumn:83
+ Python lint error (F541) see https://docs.astral.sh/ruff/rules/f-string-missing-placeholders :f-string without any placeholders
+File:/home/sujan/zephyrproject/generate_pdf_report.py
+Line:175
+Column:13
+EndLine:175
+EndColumn:70
+ Python lint error (F541) see https://docs.astral.sh/ruff/rules/f-string-missing-placeholders :f-string without any placeholders
+File:/home/sujan/zephyrproject/generate_pdf_report.py
+Line:176
+Column:13
+EndLine:176
+EndColumn:18
+ Python lint error (F401) see https://docs.astral.sh/ruff/rules/unused-import :`pathlib.Path` imported but unused
+File:/home/sujan/zephyrproject/modules/hal/microchip/mpfs/soc_config_generator/mpfs_configuration_generator.py
+Line:12
+Column:21
+EndLine:12
+EndColumn:25
+ Python lint error (E722) see https://docs.astral.sh/ruff/rules/bare-except :Do not use bare `except`
+File:/home/sujan/zephyrproject/modules/hal/microchip/mpfs/soc_config_generator/mpfs_configuration_generator.py
+Line:181
+Column:5
+EndLine:181
+EndColumn:11
+ Python lint error (F841) see https://docs.astral.sh/ruff/rules/unused-variable :Local variable `stest1` is assigned to but never used
+File:/home/sujan/zephyrproject/modules/hal/microchip/mpfs/soc_config_generator/mpfs_configuration_generator.py
+Line:331
+Column:9
+EndLine:331
+EndColumn:15
+ Python lint error (F841) see https://docs.astral.sh/ruff/rules/unused-variable :Local variable `default_value` is assigned to but never used
+File:/home/sujan/zephyrproject/modules/hal/microchip/mpfs/soc_config_generator/mpfs_configuration_generator.py
+Line:360
+Column:13
+EndLine:360
+EndColumn:26
+ Python lint error (E711) see https://docs.astral.sh/ruff/rules/none-comparison :Comparison to `None` should be `cond is not None`
+File:/home/sujan/zephyrproject/modules/hal/microchip/mpfs/soc_config_generator/mpfs_configuration_generator.py
+Line:429
+Column:20
+EndLine:429
+EndColumn:24
+ Python lint error (F841) see https://docs.astral.sh/ruff/rules/unused-variable :Local variable `debug_reg_csv` is assigned to but never used
+File:/home/sujan/zephyrproject/modules/hal/microchip/mpfs/soc_config_generator/mpfs_configuration_generator.py
+Line:696
+Column:13
+EndLine:696
+EndColumn:26
+ Python lint error (F841) see https://docs.astral.sh/ruff/rules/unused-variable :Local variable `gen_xml` is assigned to but never used
+File:/home/sujan/zephyrproject/modules/hal/microchip/mpfs/soc_config_generator/mpfs_configuration_generator.py
+Line:701
+Column:13
+EndLine:701
+EndColumn:20
+ Python lint error (I001) see https://docs.astral.sh/ruff/rules/unsorted-imports :Import block is un-sorted or un-formatted
+File:/home/sujan/zephyrproject/zephyr/samples/basic/blinky/blink_probe.py
+Line:1
+Column:1
+EndLine:2
+EndColumn:12

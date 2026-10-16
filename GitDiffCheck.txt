@@ -1,0 +1,5 @@
+Git conflict markers and whitespace errors are not allowed in added changes
+
+ efd69b94bd843d59139e52ab9e601668edd7dc71: zephyr/samples/modules/tflite-micro/hello_world/train/README.md:63: new blank line at EOF.
+efd69b94bd843d59139e52ab9e601668edd7dc71: zephyr/samples/modules/tflite-micro/magic_wand/renode/litex-vexriscv-tflite.repl:35: new blank line at EOF.
+efd69b94bd843d59139e52ab9e601668edd7dc71: zephyr/samples/modules/tflite-micro/magic_wand/renode/litex-vexriscv-tflite.robot:107: new blank line at EOF.

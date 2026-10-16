@@ -8,6 +8,7 @@ env/
 build/
 build_test/
 twister-out/
+twister-out.*/
 **/build/
 */**/build/
 *.o
@@ -18,6 +19,7 @@ twister-out/
 *.ninja_deps
 *.ninja_log
 .ninja_*
+*edbg_log.txt
 
 # Root-level west metadata & external vendor HAL modules
 /.west/

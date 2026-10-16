@@ -1,0 +1,4 @@
+See https://docs.zephyrproject.org/latest/contribute/guidelines.html#commit-guidelines for more details.
+
+ 1: T1 Title exceeds max length (77>72): "fix: include internal zephyr module helper folders and update root .gitignore"
+3: B6 Body message is missing

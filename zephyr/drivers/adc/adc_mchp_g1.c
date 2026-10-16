@@ -17,7 +17,7 @@
 #include <zephyr/dt-bindings/adc/mchp_sam_d5x_e5x_adc.h>
 #elif defined(CONFIG_SOC_FAMILY_MICROCHIP_PIC32CX_SG)
 #include <zephyr/dt-bindings/adc/mchp_pic32cx_sg_adc.h>
-#elif defined(CONFIG_SOC_FAMILY_MICROCHIP_PIC32CM_JH)
+#elif defined(CONFIG_SOC_FAMILY_MICROCHIP_PIC32CM_JH) || defined(CONFIG_SOC_FAMILY_MICROCHIP_PIC32CM_LS)
 #include <zephyr/dt-bindings/adc/mchp_pic32cm_jh_adc.h>
 #endif /* SOC_FAMILY_MICROCHIP_SAM_D5X_E5X || SOC_FAMILY_MICROCHIP_PIC32CX_SG */
 #define ADC_CONTEXT_USES_KERNEL_TIMER
@@ -27,6 +27,9 @@
 
 LOG_MODULE_REGISTER(adc_mchp_g1, CONFIG_ADC_LOG_LEVEL);
 
+#ifdef ADC_REGS
+#undef ADC_REGS
+#endif
 #define ADC_REGS ((const struct adc_mchp_dev_config *)(dev)->config)->regs
 /* Calculate ADC sample length (SAMPLEN) from sampling time (ns), ADC GCLK (Hz),
  * and prescaler value.
@@ -442,7 +445,7 @@ static int adc_set_prescalar(adc_registers_t *adc_reg, uint16_t prescaler)
 	return 0;
 }
 
-#elif defined(CONFIG_SOC_FAMILY_MICROCHIP_PIC32CM_JH)
+#elif defined(CONFIG_SOC_FAMILY_MICROCHIP_PIC32CM_JH) || defined(CONFIG_SOC_FAMILY_MICROCHIP_PIC32CM_LS)
 
 /* ADC Correction enable */
 static inline void adc_correction_enable(adc_registers_t *adc_reg)
@@ -479,7 +482,11 @@ static int adc_set_reference(adc_registers_t *adc_reg, enum adc_reference refere
 	if (reference == ADC_REF_INTERNAL) {
 		/* Manually enable internal references */
 		SUPC_VREF &= ~SUPC_VREF_SEL_Msk;
+#if defined(SUPC_VREF_SEL_2V048)
 		SUPC_VREF |= SUPC_VREF_SEL_2V048;
+#elif defined(SUPC_VREF_SEL_2V4)
+		SUPC_VREF |= SUPC_VREF_SEL_2V4;
+#endif
 		SUPC_VREF |= SUPC_VREF_ONDEMAND_Msk;
 		SUPC_VREF |= SUPC_VREF_VREFOE_Msk;
 	}
@@ -552,7 +559,11 @@ static int adc_set_input_negative(adc_registers_t *adc_reg, uint8_t input_negati
 		/* In single-ended mode, connect negative input to GND */
 		adc_reg->ADC_CTRLC &= ~ADC_CTRLC_DIFFMODE_Msk;
 		adc_wait_synchronization(adc_reg);
+#if defined(ADC_INPUTCTRL_MUXNEG_GND_Val)
 		reg_val |= ADC_INPUTCTRL_MUXNEG(ADC_INPUTCTRL_MUXNEG_GND_Val);
+#elif defined(ADC_INPUTCTRL_MUXNEG_AVSS_Val)
+		reg_val |= ADC_INPUTCTRL_MUXNEG(ADC_INPUTCTRL_MUXNEG_AVSS_Val);
+#endif
 	}
 	adc_reg->ADC_INPUTCTRL = reg_val;
 	adc_wait_synchronization(adc_reg);
@@ -1077,7 +1088,7 @@ static int adc_mchp_init(const struct device *dev)
 	dev_cfg->config_func(dev);
 	adc_init_factory_calib_value(dev);
 	adc_interrupt_enable(ADC_REGS);
-	adc_controller_enable(ADC_REGS);
+	adc_controller_enable(ADC_REGS);  
 	adc_context_unlock_unconditionally(&dev_data->ctx);
 
 	return ret;
@@ -1088,6 +1099,11 @@ static DEVICE_API(adc, adc_mchp_api) = {
 	.read = adc_mchp_read,
 #ifdef CONFIG_ADC_ASYNC
 	.read_async = adc_mchp_read_async,
+#endif
+#if defined(CONFIG_SOC_FAMILY_MICROCHIP_PIC32CM_LS)
+	.ref_internal = 2400,
+#else
+	.ref_internal = 2048,
 #endif
 };
 

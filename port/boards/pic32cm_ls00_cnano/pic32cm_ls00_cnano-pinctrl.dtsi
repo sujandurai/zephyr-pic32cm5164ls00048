@@ -13,6 +13,26 @@
 #define MCHP_PINMUX_PB09_SERCOM3_PAD1 MCHP_PINMUX(b, 9, d, periph)
 #endif
 
+#ifndef MCHP_PINMUX_PA12_SERCOM2_PAD0
+#define MCHP_PINMUX_PA12_SERCOM2_PAD0 MCHP_PINMUX(a, 12, c, periph)
+#endif
+
+#ifndef MCHP_PINMUX_PA13_SERCOM2_PAD1
+#define MCHP_PINMUX_PA13_SERCOM2_PAD1 MCHP_PINMUX(a, 13, c, periph)
+#endif
+
+#ifndef MCHP_PINMUX_PA14_SERCOM2_PAD2
+#define MCHP_PINMUX_PA14_SERCOM2_PAD2 MCHP_PINMUX(a, 14, c, periph)
+#endif
+
+#ifndef MCHP_PINMUX_PA11_SERCOM2_PAD3
+#define MCHP_PINMUX_PA11_SERCOM2_PAD3 MCHP_PINMUX(a, 11, d, periph)
+#endif
+
+#ifndef MCHP_PINMUX_PA02_ADC0_AIN0
+#define MCHP_PINMUX_PA02_ADC0_AIN0 MCHP_PINMUX(a, 2, b, periph)
+#endif
+
 &pinctrl {
 	sercom0_uart_default: sercom0_uart_default {
 		group1 {
@@ -21,10 +41,34 @@
 		};
 	};
 	
+	sercom1_i2c_default: sercom1_i2c_default {
+		group1 {
+			pinmux = <MCHP_PINMUX_PA16_SERCOM1_PAD0>,
+				 <MCHP_PINMUX_PA17_SERCOM1_PAD1>;
+		};
+	};
+
 	sercom3_uart_default: sercom3_uart_default {
 		group1 {
 			pinmux = <MCHP_PINMUX_PB08_SERCOM3_PAD0>,
 				 <MCHP_PINMUX_PB09_SERCOM3_PAD1>;
+		};
+	};
+
+	sercom2_spi_default: sercom2_spi_default {
+		group1 {
+			pinmux = <MCHP_PINMUX_PA12_SERCOM2_PAD0>,  /* MOSI (PA12, function C) */
+				 <MCHP_PINMUX_PA13_SERCOM2_PAD1>;  /* SCK  (PA13, function C) */
+		};
+		group2 {
+			pinmux = <MCHP_PINMUX_PA11_SERCOM2_PAD3>;  /* MISO (PA11, function D) */
+			input-enable;
+		};
+	};
+
+	adc0_default: adc0_default {
+		group1 {
+			pinmux = <MCHP_PINMUX_PA02_ADC0_AIN0>;
 		};
 	};
 };

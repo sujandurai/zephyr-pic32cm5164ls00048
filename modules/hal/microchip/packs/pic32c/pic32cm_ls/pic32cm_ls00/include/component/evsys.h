@@ -3,20 +3,19 @@
  *
  * Copyright (c) 2023 Microchip Technology Inc. and its subsidiaries.
  *
- * Subject to your compliance with these terms, you may use Microchip software and any derivatives
- * exclusively with Microchip products. It is your responsibility to comply with third party license
- * terms applicable to your use of third party software (including open source software) that may
- * accompany Microchip software.
+ * SPDX-License-Identifier: Apache-2.0
  *
- * THIS SOFTWARE IS SUPPLIED BY MICROCHIP "AS IS". NO WARRANTIES, WHETHER EXPRESS, IMPLIED OR STATUTORY,
- * APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIED WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND
- * FITNESS FOR A PARTICULAR PURPOSE.
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
  *
- * IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE, INCIDENTAL OR CONSEQUENTIAL
- * LOSS, DAMAGE, COST OR EXPENSE OF ANY KIND WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF
- * MICROCHIP HAS BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THE FULLEST EXTENT
- * ALLOWED BY LAW, MICROCHIP'S TOTAL LIABILITY ON ALL CLAIMS IN ANY WAY RELATED TO THIS SOFTWARE WILL NOT
- * EXCEED THE AMOUNT OF FEES, IF ANY, THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.
+ *   http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
  *
  */
 
@@ -163,7 +162,7 @@
 
 #define EVSYS_SWEVT_CHANNEL_Pos               _UINT32_(0)                                          /* (EVSYS_SWEVT Position) Channel xx Software Selection */
 #define EVSYS_SWEVT_CHANNEL_Msk               (_UINT32_(0xFFF) << EVSYS_SWEVT_CHANNEL_Pos)         /* (EVSYS_SWEVT Mask) CHANNEL */
-#define EVSYS_SWEVT_CHANNEL(value)            (EVSYS_SWEVT_CHANNEL_Msk & (_UINT32_(value) << EVSYS_SWEVT_CHANNEL_Pos)) 
+#define EVSYS_SWEVT_CHANNEL(value)            (EVSYS_SWEVT_CHANNEL_Msk & (_UINT32_(value) << EVSYS_SWEVT_CHANNEL_Pos))
 
 /* -------- EVSYS_PRICTRL : (EVSYS Offset: 0x08) (R/W 8) Priority Control -------- */
 #define EVSYS_PRICTRL_RESETVALUE              _UINT8_(0x00)                                        /*  (EVSYS_PRICTRL) Priority Control  Reset Value */
@@ -229,7 +228,7 @@
 
 #define EVSYS_INTSTATUS_CHINT_Pos             _UINT32_(0)                                          /* (EVSYS_INTSTATUS Position) Channel 7 Pending Interrupt */
 #define EVSYS_INTSTATUS_CHINT_Msk             (_UINT32_(0xFF) << EVSYS_INTSTATUS_CHINT_Pos)        /* (EVSYS_INTSTATUS Mask) CHINT */
-#define EVSYS_INTSTATUS_CHINT(value)          (EVSYS_INTSTATUS_CHINT_Msk & (_UINT32_(value) << EVSYS_INTSTATUS_CHINT_Pos)) 
+#define EVSYS_INTSTATUS_CHINT(value)          (EVSYS_INTSTATUS_CHINT_Msk & (_UINT32_(value) << EVSYS_INTSTATUS_CHINT_Pos))
 
 /* -------- EVSYS_BUSYCH : (EVSYS Offset: 0x18) ( R/ 32) Busy Channels -------- */
 #define EVSYS_BUSYCH_RESETVALUE               _UINT32_(0x00)                                       /*  (EVSYS_BUSYCH) Busy Channels  Reset Value */
@@ -262,7 +261,7 @@
 
 #define EVSYS_BUSYCH_BUSYCH_Pos               _UINT32_(0)                                          /* (EVSYS_BUSYCH Position) Busy Channel 7 */
 #define EVSYS_BUSYCH_BUSYCH_Msk               (_UINT32_(0xFF) << EVSYS_BUSYCH_BUSYCH_Pos)          /* (EVSYS_BUSYCH Mask) BUSYCH */
-#define EVSYS_BUSYCH_BUSYCH(value)            (EVSYS_BUSYCH_BUSYCH_Msk & (_UINT32_(value) << EVSYS_BUSYCH_BUSYCH_Pos)) 
+#define EVSYS_BUSYCH_BUSYCH(value)            (EVSYS_BUSYCH_BUSYCH_Msk & (_UINT32_(value) << EVSYS_BUSYCH_BUSYCH_Pos))
 
 /* -------- EVSYS_READYUSR : (EVSYS Offset: 0x1C) ( R/ 32) Ready Users -------- */
 #define EVSYS_READYUSR_RESETVALUE             _UINT32_(0xFFFFFFFF)                                 /*  (EVSYS_READYUSR) Ready Users  Reset Value */
@@ -295,7 +294,7 @@
 
 #define EVSYS_READYUSR_READYUSR_Pos           _UINT32_(0)                                          /* (EVSYS_READYUSR Position) Ready User for Channel 7 */
 #define EVSYS_READYUSR_READYUSR_Msk           (_UINT32_(0xFF) << EVSYS_READYUSR_READYUSR_Pos)      /* (EVSYS_READYUSR Mask) READYUSR */
-#define EVSYS_READYUSR_READYUSR(value)        (EVSYS_READYUSR_READYUSR_Msk & (_UINT32_(value) << EVSYS_READYUSR_READYUSR_Pos)) 
+#define EVSYS_READYUSR_READYUSR(value)        (EVSYS_READYUSR_READYUSR_Msk & (_UINT32_(value) << EVSYS_READYUSR_READYUSR_Pos))
 
 /* -------- EVSYS_USER : (EVSYS Offset: 0x120) (R/W 8) User Multiplexer n -------- */
 #define EVSYS_USER_RESETVALUE                 _UINT8_(0x00)                                        /*  (EVSYS_USER) User Multiplexer n  Reset Value */
@@ -376,7 +375,7 @@
 
 #define EVSYS_NONSECCHAN_CHANNEL_Pos          _UINT32_(0)                                          /* (EVSYS_NONSECCHAN Position) Non-Secure for Channel xx */
 #define EVSYS_NONSECCHAN_CHANNEL_Msk          (_UINT32_(0xFFF) << EVSYS_NONSECCHAN_CHANNEL_Pos)    /* (EVSYS_NONSECCHAN Mask) CHANNEL */
-#define EVSYS_NONSECCHAN_CHANNEL(value)       (EVSYS_NONSECCHAN_CHANNEL_Msk & (_UINT32_(value) << EVSYS_NONSECCHAN_CHANNEL_Pos)) 
+#define EVSYS_NONSECCHAN_CHANNEL(value)       (EVSYS_NONSECCHAN_CHANNEL_Msk & (_UINT32_(value) << EVSYS_NONSECCHAN_CHANNEL_Pos))
 
 /* -------- EVSYS_NSCHKCHAN : (EVSYS Offset: 0x1DC) (R/W 32) Non-Secure Channels Check -------- */
 #define EVSYS_NSCHKCHAN_RESETVALUE            _UINT32_(0x00)                                       /*  (EVSYS_NSCHKCHAN) Non-Secure Channels Check  Reset Value */
@@ -421,7 +420,7 @@
 
 #define EVSYS_NSCHKCHAN_CHANNEL_Pos           _UINT32_(0)                                          /* (EVSYS_NSCHKCHAN Position) Channel xx to be checked as non-secured */
 #define EVSYS_NSCHKCHAN_CHANNEL_Msk           (_UINT32_(0xFFF) << EVSYS_NSCHKCHAN_CHANNEL_Pos)     /* (EVSYS_NSCHKCHAN Mask) CHANNEL */
-#define EVSYS_NSCHKCHAN_CHANNEL(value)        (EVSYS_NSCHKCHAN_CHANNEL_Msk & (_UINT32_(value) << EVSYS_NSCHKCHAN_CHANNEL_Pos)) 
+#define EVSYS_NSCHKCHAN_CHANNEL(value)        (EVSYS_NSCHKCHAN_CHANNEL_Msk & (_UINT32_(value) << EVSYS_NSCHKCHAN_CHANNEL_Pos))
 
 /* -------- EVSYS_NONSECUSER0 : (EVSYS Offset: 0x1E0) (R/W 32) Users Security Attribution -------- */
 #define EVSYS_NONSECUSER0_RESETVALUE          _UINT32_(0x00)                                       /*  (EVSYS_NONSECUSER0) Users Security Attribution  Reset Value */
@@ -526,7 +525,7 @@
 
 #define EVSYS_NONSECUSER0_USER_Pos            _UINT32_(0)                                          /* (EVSYS_NONSECUSER0 Position) Non-Secure for User 3x */
 #define EVSYS_NONSECUSER0_USER_Msk            (_UINT32_(0xFFFFFFFF) << EVSYS_NONSECUSER0_USER_Pos) /* (EVSYS_NONSECUSER0 Mask) USER */
-#define EVSYS_NONSECUSER0_USER(value)         (EVSYS_NONSECUSER0_USER_Msk & (_UINT32_(value) << EVSYS_NONSECUSER0_USER_Pos)) 
+#define EVSYS_NONSECUSER0_USER(value)         (EVSYS_NONSECUSER0_USER_Msk & (_UINT32_(value) << EVSYS_NONSECUSER0_USER_Pos))
 
 /* -------- EVSYS_NONSECUSER1 : (EVSYS Offset: 0x1E4) (R/W 32) Users Security Attribution -------- */
 #define EVSYS_NONSECUSER1_RESETVALUE          _UINT32_(0x00)                                       /*  (EVSYS_NONSECUSER1) Users Security Attribution  Reset Value */
@@ -595,7 +594,7 @@
 
 #define EVSYS_NONSECUSER1_USER_Pos            _UINT32_(0)                                          /* (EVSYS_NONSECUSER1 Position) Non-Secure for User 5x */
 #define EVSYS_NONSECUSER1_USER_Msk            (_UINT32_(0xFFFFF) << EVSYS_NONSECUSER1_USER_Pos)    /* (EVSYS_NONSECUSER1 Mask) USER */
-#define EVSYS_NONSECUSER1_USER(value)         (EVSYS_NONSECUSER1_USER_Msk & (_UINT32_(value) << EVSYS_NONSECUSER1_USER_Pos)) 
+#define EVSYS_NONSECUSER1_USER(value)         (EVSYS_NONSECUSER1_USER_Msk & (_UINT32_(value) << EVSYS_NONSECUSER1_USER_Pos))
 
 /* -------- EVSYS_NSCHKUSER0 : (EVSYS Offset: 0x1F0) (R/W 32) Non-Secure Users Check -------- */
 #define EVSYS_NSCHKUSER0_RESETVALUE           _UINT32_(0x00)                                       /*  (EVSYS_NSCHKUSER0) Non-Secure Users Check  Reset Value */
@@ -700,7 +699,7 @@
 
 #define EVSYS_NSCHKUSER0_USER_Pos             _UINT32_(0)                                          /* (EVSYS_NSCHKUSER0 Position) User 3x to be checked as non-secured */
 #define EVSYS_NSCHKUSER0_USER_Msk             (_UINT32_(0xFFFFFFFF) << EVSYS_NSCHKUSER0_USER_Pos)  /* (EVSYS_NSCHKUSER0 Mask) USER */
-#define EVSYS_NSCHKUSER0_USER(value)          (EVSYS_NSCHKUSER0_USER_Msk & (_UINT32_(value) << EVSYS_NSCHKUSER0_USER_Pos)) 
+#define EVSYS_NSCHKUSER0_USER(value)          (EVSYS_NSCHKUSER0_USER_Msk & (_UINT32_(value) << EVSYS_NSCHKUSER0_USER_Pos))
 
 /* -------- EVSYS_NSCHKUSER1 : (EVSYS Offset: 0x1F4) (R/W 32) Non-Secure Users Check -------- */
 #define EVSYS_NSCHKUSER1_RESETVALUE           _UINT32_(0x00)                                       /*  (EVSYS_NSCHKUSER1) Non-Secure Users Check  Reset Value */
@@ -769,7 +768,7 @@
 
 #define EVSYS_NSCHKUSER1_USER_Pos             _UINT32_(0)                                          /* (EVSYS_NSCHKUSER1 Position) User 5x to be checked as non-secured */
 #define EVSYS_NSCHKUSER1_USER_Msk             (_UINT32_(0xFFFFF) << EVSYS_NSCHKUSER1_USER_Pos)     /* (EVSYS_NSCHKUSER1 Mask) USER */
-#define EVSYS_NSCHKUSER1_USER(value)          (EVSYS_NSCHKUSER1_USER_Msk & (_UINT32_(value) << EVSYS_NSCHKUSER1_USER_Pos)) 
+#define EVSYS_NSCHKUSER1_USER(value)          (EVSYS_NSCHKUSER1_USER_Msk & (_UINT32_(value) << EVSYS_NSCHKUSER1_USER_Pos))
 
 /** \brief EVSYS register offsets definitions */
 #define EVSYS_CHANNEL_REG_OFST         _UINT32_(0x00)      /* (EVSYS_CHANNEL) Channel n Control Offset */

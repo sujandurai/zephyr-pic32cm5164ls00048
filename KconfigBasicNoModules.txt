@@ -1,0 +1,21 @@
+See https://docs.zephyrproject.org/latest/build/kconfig/tips.html for more details.
+
+ Undefined Kconfig symbols:
+
+ warning: undefined symbol HAS_SWJ:
+
+- Referenced at soc/microchip/pic32c/pic32cm_ls/Kconfig:4:
+
+config SOC_FAMILY_MICROCHIP_PIC32CM_LS
+	bool
+	select ARM
+	select MICROCHIP_PIC32C
+	select SOC_RESET_HOOK
+	select CPU_CORTEX_M23
+	select CPU_CORTEX_M_HAS_SYSTICK
+	select CPU_CORTEX_M_HAS_VTOR
+	select CPU_HAS_ARM_MPU
+	select HAS_CMSIS_CORE
+	select HAS_SWJ
+	select INIT_ARCH_HW_AT_BOOT
+	select CLOCK_CONTROL

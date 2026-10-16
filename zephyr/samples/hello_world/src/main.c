@@ -8,16 +8,22 @@ int main(void)
 {
 	int count = 0;
 
+	printk("\n");
+	printk("====================================================\n");
+	printk("   Hello World from PIC32CM LS00 Curiosity Nano!   \n");
+	printk("   Running on Cortex-M23 @ 48 MHz with Zephyr OS   \n");
+	printk("====================================================\n\n");
+
 	if (gpio_is_ready_dt(&led)) {
 		gpio_pin_configure_dt(&led, GPIO_OUTPUT_ACTIVE);
 	}
 
 	while (1) {
-		printk("Hello World from PIC32CM LS00 Curiosity Nano! Count: %d\r\n", count++);
 		if (gpio_is_ready_dt(&led)) {
 			gpio_pin_toggle_dt(&led);
 		}
-		k_sleep(K_MSEC(1000));
+		printk("Hello World! (Blink count: %d)\n", ++count);
+		k_msleep(1000);
 	}
 
 	return 0;

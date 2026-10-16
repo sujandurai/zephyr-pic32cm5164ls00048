@@ -1,0 +1,31 @@
+See https://docs.zephyrproject.org/latest/contribute/style/cmake.html for more details.
+
+ CMakeStyle (command-case):use lowercase command 'set'
+File:zephyr/cmake/modules/FindZephyr-sdk.cmake
+Line:71
+Column:3
+ CMakeStyle (command-case):use lowercase command 'set'
+File:zephyr/cmake/modules/FindZephyr-sdk.cmake
+Line:72
+Column:3
+ CMakeStyle (command-case):use lowercase command 'set'
+File:zephyr/cmake/modules/FindZephyr-sdk.cmake
+Line:73
+Column:3
+ CMakeStyle (command-case):use lowercase command 'set'
+File:zephyr/cmake/modules/FindZephyr-sdk.cmake
+Line:74
+Column:3
+ CMakeStyle (command-case):use lowercase command 'set'
+File:zephyr/cmake/modules/FindZephyr-sdk.cmake
+Line:89
+Column:5
+ CMakeStyle (command-case):use lowercase command 'set'
+File:zephyr/cmake/modules/FindZephyr-sdk.cmake
+Line:165
+Column:3
+ CMakeStyle (command-case):use lowercase command 'set'
+File:zephyr/cmake/modules/FindZephyr-sdk.cmake
+Line:166
+Column:3
+ cmake_style.py failed on 'zephyr/cmake/modules/boards.cmake' (exit -11):

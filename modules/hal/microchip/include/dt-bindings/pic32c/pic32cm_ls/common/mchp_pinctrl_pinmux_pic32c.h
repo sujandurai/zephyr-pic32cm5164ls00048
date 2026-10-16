@@ -1,7 +1,6 @@
+/* SPDX-License-Identifier: Apache-2.0 */
 /*
  * Copyright (c) 2026 Microchip Technology Inc.
- *
- * SPDX-License-Identifier: Apache-2.0
  */
 
 #ifndef INCLUDE_DT_BINDINGS_PIC32CM_LS_COMMON_MCHP_PINCTRL_PINMUX_PIC32C_H_
@@ -78,34 +77,27 @@
 
 /*
  * MCHP pinmux bit field macro:
- * Combines port, pin number, function, and peripheral mux into a single 32-bit value.
+ * Combines port, pin number, function, and peripheral mux into a 32-bit value.
  */
-#define MCHP_PINMUX(port, pin_num, pin_mux, func)                              \
-  ((((MCHP_PINMUX_PORT_##port) & MCHP_PINMUX_PORT_MSK)                         \
-    << MCHP_PINMUX_PORT_POS) |                                                 \
-   (((pin_num) & MCHP_PINMUX_PIN_MSK) << MCHP_PINMUX_PIN_POS) |                \
-   (((MCHP_PINMUX_FUNC_##func) & MCHP_PINMUX_FUNC_MSK)                         \
-    << MCHP_PINMUX_FUNC_POS) |                                                 \
-   (((MCHP_PINMUX_PERIPH_##pin_mux) & MCHP_PINMUX_PERIPH_MSK)                  \
-    << MCHP_PINMUX_PERIPH_POS))
+#define MCHP_PINMUX(port, pin_num, pin_mux, func) \
+	((((MCHP_PINMUX_PORT_##port) & MCHP_PINMUX_PORT_MSK) \
+	  << MCHP_PINMUX_PORT_POS) | \
+	 (((pin_num) & MCHP_PINMUX_PIN_MSK) << MCHP_PINMUX_PIN_POS) | \
+	 (((MCHP_PINMUX_FUNC_##func) & MCHP_PINMUX_FUNC_MSK) \
+	  << MCHP_PINMUX_FUNC_POS) | \
+	 (((MCHP_PINMUX_PERIPH_##pin_mux) & MCHP_PINMUX_PERIPH_MSK) \
+	  << MCHP_PINMUX_PERIPH_POS))
 
 /*
  * Getters used by pinctrl_mchp_port_g1.c
  */
-#define MCHP_PINMUX_PIN_GET(pincfg)                                            \
-  ((pincfg >> MCHP_PINMUX_PIN_POS) & MCHP_PINMUX_PIN_MSK)
-#define MCHP_PINMUX_PORT_GET(pincfg)                                           \
-  ((pincfg >> MCHP_PINMUX_PORT_POS) & MCHP_PINMUX_PORT_MSK)
-#define MCHP_PINMUX_FUNC_GET(pincfg)                                           \
-  ((pincfg >> MCHP_PINMUX_FUNC_POS) & MCHP_PINMUX_FUNC_MSK)
-#define MCHP_PINMUX_PERIPH_GET(pincfg)                                         \
-  ((pincfg >> MCHP_PINMUX_PERIPH_POS) & MCHP_PINMUX_PERIPH_MSK)
-
-/* SERCOM0 for Curiosity Nano CDC UART */
-#define MCHP_PINMUX_PA22_SERCOM0_PAD0 \
-	MCHP_PINMUX(a, 22, c, periph)
-
-#define MCHP_PINMUX_PA23_SERCOM0_PAD1 \
-	MCHP_PINMUX(a, 23, c, periph)
+#define MCHP_PINMUX_PIN_GET(pincfg) \
+	((pincfg >> MCHP_PINMUX_PIN_POS) & MCHP_PINMUX_PIN_MSK)
+#define MCHP_PINMUX_PORT_GET(pincfg) \
+	((pincfg >> MCHP_PINMUX_PORT_POS) & MCHP_PINMUX_PORT_MSK)
+#define MCHP_PINMUX_FUNC_GET(pincfg) \
+	((pincfg >> MCHP_PINMUX_FUNC_POS) & MCHP_PINMUX_FUNC_MSK)
+#define MCHP_PINMUX_PERIPH_GET(pincfg) \
+	((pincfg >> MCHP_PINMUX_PERIPH_POS) & MCHP_PINMUX_PERIPH_MSK)
 
 #endif /* INCLUDE_DT_BINDINGS_PIC32CM_LS_COMMON_MCHP_PINCTRL_PINMUX_PIC32C_H_ */

@@ -37,6 +37,10 @@
 #include <zephyr/drivers/clock_control/mchp_clock_pic32cm_pl.h>
 #endif /* CONFIG_CLOCK_CONTROL_MCHP_PIC32CM_PL */
 
+#if CONFIG_CLOCK_CONTROL_MCHP_PIC32CM_LS
+#include <zephyr/drivers/clock_control/mchp_clock_pic32cm_ls.h>
+#endif /* CONFIG_CLOCK_CONTROL_MCHP_PIC32CM_LS */
+
 #if CONFIG_CLOCK_CONTROL_MCHP_PIC32CZ_CA
 #include <zephyr/drivers/clock_control/mchp_clock_pic32cz_ca.h>
 #endif /* CONFIG_CLOCK_CONTROL_MCHP_PIC32CZ_CA */

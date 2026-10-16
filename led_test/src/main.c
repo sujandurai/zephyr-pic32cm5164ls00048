@@ -6,29 +6,22 @@
 #include <zephyr/kernel.h>
 #include <zephyr/drivers/gpio.h>
 #include <zephyr/sys/printk.h>
+#include <soc.h>
 #include <stdint.h>
 
-/* Direct register addresses for PIC32CM LS00 (SAM L10/L11 architecture) */
-#define MCLK_BASE         0x40000800UL
-#define MCLK_APBAMASK     (*(volatile uint32_t *)(MCLK_BASE + 0x14U))
-#define MCLK_APBBMASK     (*(volatile uint32_t *)(MCLK_BASE + 0x18U))
-#define MCLK_APBCMASK     (*(volatile uint32_t *)(MCLK_BASE + 0x1CU))
-
-/* PORT A & PORT B Base Registers (Non-Secure and Secure aliases) */
-#define PORTA_BASE_NS     0x40003200UL
-#define PORTB_BASE_NS     0x40003280UL
-#define PORTB_BASE_SEC    0x50003280UL
-
-#define PORT_DIRSET(base)   (*(volatile uint32_t *)((base) + 0x08U))
-#define PORT_OUTTGL(base)   (*(volatile uint32_t *)((base) + 0x1CU))
-#define PORT_OUTCLR(base)   (*(volatile uint32_t *)((base) + 0x14U))
-#define PORT_OUTSET(base)   (*(volatile uint32_t *)((base) + 0x18U))
-#define PORT_PINCFG(base, pin) (*(volatile uint8_t *)((base) + 0x40U + (pin)))
-
-#define PB02_MASK  (1U << 2)
 #define PA15_MASK  (1U << 15)
 
-/* Zephyr GPIO Devicetree */
+/* Diagnostic register captures recorded in soc.c (.noinit section) */
+extern volatile uint32_t dbg_trap_code;
+extern volatile uint32_t dbg_gclk_genctrl0;
+extern volatile uint32_t dbg_gclk_syncbusy;
+extern volatile uint32_t dbg_mclk_cpudiv;
+extern volatile uint32_t dbg_oscctrl_dpllctrla;
+extern volatile uint32_t dbg_oscctrl_dpllstatus;
+extern volatile uint32_t dbg_pm_plcfg;
+extern volatile uint32_t dbg_nvmctrl_ctrlb;
+
+/* Zephyr GPIO Devicetree for LED0 */
 #define LED0_NODE DT_ALIAS(led0)
 static const struct gpio_dt_spec led0 = GPIO_DT_SPEC_GET(LED0_NODE, gpios);
 
@@ -45,50 +38,76 @@ int main(void)
 	int count = 0;
 
 	printk("\n");
-	printk("********************************************\n");
-	printk("PIC32CM5164LS00048 FORCED LED BLINK RUNNING\n");
-	printk("********************************************\n");
+	printk("====================================================\n");
+	printk("PIC32CM5164LS00048 FDPLL96M 48MHz CLOCK & LED TEST\n");
+	printk("====================================================\n");
 
-	/* 1. Ensure all APB peripheral clocks are enabled in MCLK */
-	MCLK_APBAMASK = 0xFFFFFFFF;
-	MCLK_APBBMASK = 0xFFFFFFFF;
-	MCLK_APBCMASK = 0xFFFFFFFF;
+	printk(">>> Diagnostic Trap Code: %u <<<\n", (unsigned int)dbg_trap_code);
+	if (dbg_trap_code == 0) {
+		printk("    -> STATUS: 48 MHz FDPLL96M LOCKED & ACTIVE!\n");
+	} else if (dbg_trap_code == 1) {
+		printk("    -> STATUS: FDPLL lock timed out (Running on 16 MHz fallback)\n");
+	} else if (dbg_trap_code == 3) {
+		printk("    -> STATUS: GCLK0 switch timed out\n");
+	}
 
-	/* 2. Configure PB02 directly on hardware registers (both NS and Secure) */
-	PORT_DIRSET(PORTB_BASE_NS) = PB02_MASK;
-	PORT_DIRSET(PORTB_BASE_SEC) = PB02_MASK;
-	PORT_DIRSET(PORTA_BASE_NS) = PA15_MASK;
+	printk("\n--- Clock Registers at Early Boot ---\n");
+	printk("1. GCLK_GENCTRL[0]  = 0x%08X (Source=%u, DIV=%u)\n",
+	       dbg_gclk_genctrl0,
+	       (unsigned int)(dbg_gclk_genctrl0 & 0x0F),
+	       (unsigned int)((dbg_gclk_genctrl0 >> 16) & 0xFFFF));
+	printk("2. GCLK_SYNCBUSY    = 0x%08X\n", dbg_gclk_syncbusy);
+	printk("3. MCLK_CPUDIV      = 0x%08X (CPUDIV=%u)\n",
+	       dbg_mclk_cpudiv, (unsigned int)dbg_mclk_cpudiv);
+	printk("4. DPLLCTRLA        = 0x%08X (ENABLE=%u)\n",
+	       dbg_oscctrl_dpllctrla,
+	       (unsigned int)((dbg_oscctrl_dpllctrla >> 1) & 0x01));
+	printk("5. DPLLSTATUS       = 0x%08X (LOCK=%u, CLKRDY=%u)\n",
+	       dbg_oscctrl_dpllstatus,
+	       (unsigned int)(dbg_oscctrl_dpllstatus & 0x01),
+	       (unsigned int)((dbg_oscctrl_dpllstatus >> 1) & 0x01));
+	printk("6. PM_PLCFG         = 0x%08X (PLSEL=%u)\n",
+	       dbg_pm_plcfg, (unsigned int)(dbg_pm_plcfg & 0x03));
+	printk("7. NVMCTRL_CTRLB    = 0x%08X (RWS=%u)\n",
+	       dbg_nvmctrl_ctrlb, (unsigned int)((dbg_nvmctrl_ctrlb >> 1) & 0x0F));
 
-	/* Disable PMUX so pin is in GPIO mode */
-	PORT_PINCFG(PORTB_BASE_NS, 2) = 0;
-	PORT_PINCFG(PORTB_BASE_SEC, 2) = 0;
-	PORT_PINCFG(PORTA_BASE_NS, 15) = 0;
+	uint32_t src = GCLK_REGS->GCLK_GENCTRL[0] & 0x0F;
+	uint32_t sleep_ms = 200;
 
-	/* 3. Also configure via Zephyr GPIO driver */
+	if (src == 0x08) {
+		printk("\n>>> SUCCESS: GCLK0 is running from FDPLL96M at 48.0 MHz! <<<\n");
+		sleep_ms = 100; /* Fast blink = 48 MHz */
+	} else if (src == 0x05) {
+		printk("\n>>> WARNING: GCLK0 is running from OSC16M at 16.0 MHz! <<<\n");
+		sleep_ms = 1000; /* Slow blink = 16 MHz */
+	} else {
+		printk("\n>>> GCLK0 Source is 0x%X <<<\n", (unsigned int)src);
+	}
+	printk("====================================================\n\n");
+
+	/* Configure PA15 (Yellow LED0) */
 	if (gpio_is_ready_dt(&led0)) {
 		gpio_pin_configure_dt(&led0, GPIO_OUTPUT_ACTIVE);
-		printk("Zephyr GPIO driver configured LED0 (PB02)\n");
+		printk("Zephyr GPIO driver configured for LED0 (PA15)\n");
 	} else {
-		printk("Zephyr GPIO driver not ready, using direct register fallback\n");
+		printk("Zephyr GPIO driver not ready for LED0, using direct PORT registers\n");
+		PORT_SEC_REGS->GROUP[0].PORT_DIRSET = PA15_MASK;
+		PORT_SEC_REGS->GROUP[0].PORT_PINCFG[15] = 0;
 	}
 
 	while (1) {
 		count++;
 
-		/* Direct toggle PB02 (Non-Secure and Secure) + PA15 */
-		PORT_OUTTGL(PORTB_BASE_NS) = PB02_MASK;
-		PORT_OUTTGL(PORTB_BASE_SEC) = PB02_MASK;
-		PORT_OUTTGL(PORTA_BASE_NS) = PA15_MASK;
-
-		/* Also toggle via Zephyr API if ready */
+		/* Toggle PA15 (Yellow LED0) */
 		if (gpio_is_ready_dt(&led0)) {
 			gpio_pin_toggle_dt(&led0);
+		} else {
+			PORT_SEC_REGS->GROUP[0].PORT_OUTTGL = PA15_MASK;
 		}
 
-		printk("Blink iteration #%d: PB02 Toggled!\n", count);
+		printk("Blink count: %d (Source=0x%X, Sleep=%dms)\n", count, (unsigned int)(GCLK_REGS->GCLK_GENCTRL[0] & 0x0F), (int)sleep_ms);
 
-		/* Reliable delay (500ms equivalent at 48MHz CPU clock) */
-		delay_cycles(4000000);
+		k_msleep(sleep_ms);
 	}
 
 	return 0;

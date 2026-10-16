@@ -11,10 +11,8 @@ config SOC_FAMILY_MICROCHIP_PIC32CM_LS
 	select CPU_CORTEX_M_HAS_VTOR
 	select CPU_HAS_ARM_MPU
 	select HAS_CMSIS_CORE
-	select HAS_SWJ
 	select INIT_ARCH_HW_AT_BOOT
 	select CLOCK_CONTROL
-
 
 rsource "Kconfig.soc"
 

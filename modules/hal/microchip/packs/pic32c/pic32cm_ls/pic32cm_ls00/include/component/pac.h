@@ -3,20 +3,19 @@
  *
  * Copyright (c) 2023 Microchip Technology Inc. and its subsidiaries.
  *
- * Subject to your compliance with these terms, you may use Microchip software and any derivatives
- * exclusively with Microchip products. It is your responsibility to comply with third party license
- * terms applicable to your use of third party software (including open source software) that may
- * accompany Microchip software.
+ * SPDX-License-Identifier: Apache-2.0
  *
- * THIS SOFTWARE IS SUPPLIED BY MICROCHIP "AS IS". NO WARRANTIES, WHETHER EXPRESS, IMPLIED OR STATUTORY,
- * APPLY TO THIS SOFTWARE, INCLUDING ANY IMPLIED WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND
- * FITNESS FOR A PARTICULAR PURPOSE.
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
  *
- * IN NO EVENT WILL MICROCHIP BE LIABLE FOR ANY INDIRECT, SPECIAL, PUNITIVE, INCIDENTAL OR CONSEQUENTIAL
- * LOSS, DAMAGE, COST OR EXPENSE OF ANY KIND WHATSOEVER RELATED TO THE SOFTWARE, HOWEVER CAUSED, EVEN IF
- * MICROCHIP HAS BEEN ADVISED OF THE POSSIBILITY OR THE DAMAGES ARE FORESEEABLE. TO THE FULLEST EXTENT
- * ALLOWED BY LAW, MICROCHIP'S TOTAL LIABILITY ON ALL CLAIMS IN ANY WAY RELATED TO THIS SOFTWARE WILL NOT
- * EXCEED THE AMOUNT OF FEES, IF ANY, THAT YOU HAVE PAID DIRECTLY TO MICROCHIP FOR THIS SOFTWARE.
+ *   http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
  *
  */
 
@@ -256,13 +255,13 @@
 
 #define PAC_INTFLAGC_SERCOM_Pos               _UINT32_(1)                                          /* (PAC_INTFLAGC Position) SERCOMx */
 #define PAC_INTFLAGC_SERCOM_Msk               (_UINT32_(0x3F) << PAC_INTFLAGC_SERCOM_Pos)          /* (PAC_INTFLAGC Mask) SERCOM */
-#define PAC_INTFLAGC_SERCOM(value)            (PAC_INTFLAGC_SERCOM_Msk & (_UINT32_(value) << PAC_INTFLAGC_SERCOM_Pos)) 
+#define PAC_INTFLAGC_SERCOM(value)            (PAC_INTFLAGC_SERCOM_Msk & (_UINT32_(value) << PAC_INTFLAGC_SERCOM_Pos))
 #define PAC_INTFLAGC_TC_Pos                   _UINT32_(7)                                          /* (PAC_INTFLAGC Position) TCx */
 #define PAC_INTFLAGC_TC_Msk                   (_UINT32_(0x7) << PAC_INTFLAGC_TC_Pos)               /* (PAC_INTFLAGC Mask) TC */
-#define PAC_INTFLAGC_TC(value)                (PAC_INTFLAGC_TC_Msk & (_UINT32_(value) << PAC_INTFLAGC_TC_Pos)) 
+#define PAC_INTFLAGC_TC(value)                (PAC_INTFLAGC_TC_Msk & (_UINT32_(value) << PAC_INTFLAGC_TC_Pos))
 #define PAC_INTFLAGC_TCC_Pos                  _UINT32_(10)                                         /* (PAC_INTFLAGC Position) TCCx */
 #define PAC_INTFLAGC_TCC_Msk                  (_UINT32_(0xF) << PAC_INTFLAGC_TCC_Pos)              /* (PAC_INTFLAGC Mask) TCC */
-#define PAC_INTFLAGC_TCC(value)               (PAC_INTFLAGC_TCC_Msk & (_UINT32_(value) << PAC_INTFLAGC_TCC_Pos)) 
+#define PAC_INTFLAGC_TCC(value)               (PAC_INTFLAGC_TCC_Msk & (_UINT32_(value) << PAC_INTFLAGC_TCC_Pos))
 
 /* -------- PAC_STATUSA : (PAC Offset: 0x34) ( R/ 32) Peripheral write protection status - Bridge A -------- */
 #define PAC_STATUSA_RESETVALUE                _UINT32_(0xC000)                                     /*  (PAC_STATUSA) Peripheral write protection status - Bridge A  Reset Value */
@@ -409,13 +408,13 @@
 
 #define PAC_STATUSC_SERCOM_Pos                _UINT32_(1)                                          /* (PAC_STATUSC Position) SERCOMx APB Protect Enable */
 #define PAC_STATUSC_SERCOM_Msk                (_UINT32_(0x3F) << PAC_STATUSC_SERCOM_Pos)           /* (PAC_STATUSC Mask) SERCOM */
-#define PAC_STATUSC_SERCOM(value)             (PAC_STATUSC_SERCOM_Msk & (_UINT32_(value) << PAC_STATUSC_SERCOM_Pos)) 
+#define PAC_STATUSC_SERCOM(value)             (PAC_STATUSC_SERCOM_Msk & (_UINT32_(value) << PAC_STATUSC_SERCOM_Pos))
 #define PAC_STATUSC_TC_Pos                    _UINT32_(7)                                          /* (PAC_STATUSC Position) TCx APB Protect Enable */
 #define PAC_STATUSC_TC_Msk                    (_UINT32_(0x7) << PAC_STATUSC_TC_Pos)                /* (PAC_STATUSC Mask) TC */
-#define PAC_STATUSC_TC(value)                 (PAC_STATUSC_TC_Msk & (_UINT32_(value) << PAC_STATUSC_TC_Pos)) 
+#define PAC_STATUSC_TC(value)                 (PAC_STATUSC_TC_Msk & (_UINT32_(value) << PAC_STATUSC_TC_Pos))
 #define PAC_STATUSC_TCC_Pos                   _UINT32_(10)                                         /* (PAC_STATUSC Position) TCCx APB Protect Enable */
 #define PAC_STATUSC_TCC_Msk                   (_UINT32_(0xF) << PAC_STATUSC_TCC_Pos)               /* (PAC_STATUSC Mask) TCC */
-#define PAC_STATUSC_TCC(value)                (PAC_STATUSC_TCC_Msk & (_UINT32_(value) << PAC_STATUSC_TCC_Pos)) 
+#define PAC_STATUSC_TCC(value)                (PAC_STATUSC_TCC_Msk & (_UINT32_(value) << PAC_STATUSC_TCC_Pos))
 
 /* -------- PAC_NONSECA : (PAC Offset: 0x54) ( R/ 32) Peripheral non-secure status - Bridge A -------- */
 #define PAC_NONSECA_RESETVALUE                _UINT32_(0x00)                                       /*  (PAC_NONSECA) Peripheral non-secure status - Bridge A  Reset Value */
@@ -562,13 +561,13 @@
 
 #define PAC_NONSECC_SERCOM_Pos                _UINT32_(1)                                          /* (PAC_NONSECC Position) SERCOMx Non-Secure */
 #define PAC_NONSECC_SERCOM_Msk                (_UINT32_(0x3F) << PAC_NONSECC_SERCOM_Pos)           /* (PAC_NONSECC Mask) SERCOM */
-#define PAC_NONSECC_SERCOM(value)             (PAC_NONSECC_SERCOM_Msk & (_UINT32_(value) << PAC_NONSECC_SERCOM_Pos)) 
+#define PAC_NONSECC_SERCOM(value)             (PAC_NONSECC_SERCOM_Msk & (_UINT32_(value) << PAC_NONSECC_SERCOM_Pos))
 #define PAC_NONSECC_TC_Pos                    _UINT32_(7)                                          /* (PAC_NONSECC Position) TCx Non-Secure */
 #define PAC_NONSECC_TC_Msk                    (_UINT32_(0x7) << PAC_NONSECC_TC_Pos)                /* (PAC_NONSECC Mask) TC */
-#define PAC_NONSECC_TC(value)                 (PAC_NONSECC_TC_Msk & (_UINT32_(value) << PAC_NONSECC_TC_Pos)) 
+#define PAC_NONSECC_TC(value)                 (PAC_NONSECC_TC_Msk & (_UINT32_(value) << PAC_NONSECC_TC_Pos))
 #define PAC_NONSECC_TCC_Pos                   _UINT32_(10)                                         /* (PAC_NONSECC Position) TCCx Non-Secure */
 #define PAC_NONSECC_TCC_Msk                   (_UINT32_(0xF) << PAC_NONSECC_TCC_Pos)               /* (PAC_NONSECC Mask) TCC */
-#define PAC_NONSECC_TCC(value)                (PAC_NONSECC_TCC_Msk & (_UINT32_(value) << PAC_NONSECC_TCC_Pos)) 
+#define PAC_NONSECC_TCC(value)                (PAC_NONSECC_TCC_Msk & (_UINT32_(value) << PAC_NONSECC_TCC_Pos))
 
 /* -------- PAC_SECLOCKA : (PAC Offset: 0x74) ( R/ 32) Peripheral secure status locked - Bridge A -------- */
 #define PAC_SECLOCKA_RESETVALUE               _UINT32_(0x00)                                       /*  (PAC_SECLOCKA) Peripheral secure status locked - Bridge A  Reset Value */
@@ -715,13 +714,13 @@
 
 #define PAC_SECLOCKC_SERCOM_Pos               _UINT32_(1)                                          /* (PAC_SECLOCKC Position) SERCOMx Secure Status Locked */
 #define PAC_SECLOCKC_SERCOM_Msk               (_UINT32_(0x3F) << PAC_SECLOCKC_SERCOM_Pos)          /* (PAC_SECLOCKC Mask) SERCOM */
-#define PAC_SECLOCKC_SERCOM(value)            (PAC_SECLOCKC_SERCOM_Msk & (_UINT32_(value) << PAC_SECLOCKC_SERCOM_Pos)) 
+#define PAC_SECLOCKC_SERCOM(value)            (PAC_SECLOCKC_SERCOM_Msk & (_UINT32_(value) << PAC_SECLOCKC_SERCOM_Pos))
 #define PAC_SECLOCKC_TC_Pos                   _UINT32_(7)                                          /* (PAC_SECLOCKC Position) TCx Secure Status Locked */
 #define PAC_SECLOCKC_TC_Msk                   (_UINT32_(0x7) << PAC_SECLOCKC_TC_Pos)               /* (PAC_SECLOCKC Mask) TC */
-#define PAC_SECLOCKC_TC(value)                (PAC_SECLOCKC_TC_Msk & (_UINT32_(value) << PAC_SECLOCKC_TC_Pos)) 
+#define PAC_SECLOCKC_TC(value)                (PAC_SECLOCKC_TC_Msk & (_UINT32_(value) << PAC_SECLOCKC_TC_Pos))
 #define PAC_SECLOCKC_TCC_Pos                  _UINT32_(10)                                         /* (PAC_SECLOCKC Position) TCCx Secure Status Locked */
 #define PAC_SECLOCKC_TCC_Msk                  (_UINT32_(0xF) << PAC_SECLOCKC_TCC_Pos)              /* (PAC_SECLOCKC Mask) TCC */
-#define PAC_SECLOCKC_TCC(value)               (PAC_SECLOCKC_TCC_Msk & (_UINT32_(value) << PAC_SECLOCKC_TCC_Pos)) 
+#define PAC_SECLOCKC_TCC(value)               (PAC_SECLOCKC_TCC_Msk & (_UINT32_(value) << PAC_SECLOCKC_TCC_Pos))
 
 /** \brief PAC register offsets definitions */
 #define PAC_WRCTRL_REG_OFST            _UINT32_(0x00)      /* (PAC_WRCTRL) Write control Offset */

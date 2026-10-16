@@ -68,9 +68,11 @@ edbg -b -t pic32cm_ls00 -pv -f build/zephyr/zephyr.bin
 ---
 
 ## 📄 Documentation & Reports
+- ⭐ **[Complete Master Zephyr Porting & Support Documentation (Markdown)](COMPLETE_ZEPHYR_SUPPORT_DOCUMENTATION.md)**
 - [Complete GC00 vs LS00 Comparison Report](docs/GC00_vs_LS00_Complete_Comparison.pdf)
 - [PIC32CM5164LS00048 Technical Porting Guide](docs/PIC32CM5164LS00048_Zephyr_Porting_Technical_Doc.pdf)
 - [Interactive Porting Charts HTML](PIC32CM5164LS00048_Zephyr_Porting_Charts.html)
+- [Live Web Documentation](zephy_hml/README.md)
 
 ---
 

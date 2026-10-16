@@ -1,0 +1,4 @@
+See https://docs.zephyrproject.org/latest/contribute/guidelines.html#commit-guidelines for more details.
+
+ efd69b94bd843d59139e52ab9e601668edd7dc71: Empty commit message body
+efd69b94bd843d59139e52ab9e601668edd7dc71: Missing signed-off-by line

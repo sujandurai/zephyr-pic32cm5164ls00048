@@ -1,0 +1,810 @@
+See https://docs.zephyrproject.org/latest/contribute/style/kconfig.html for more details.
+
+ KconfigFormat (if-blank):add a blank line after 'if'
+File:zephyr/modules/Kconfig
+Line:130
+Column:1
+ KconfigFormat (if-blank):add a blank line before 'endif'
+File:zephyr/modules/Kconfig
+Line:132
+Column:1
+ KconfigFormat (if-blank):add a blank line after 'if'
+File:zephyr/modules/Kconfig.mcuboot
+Line:361
+Column:1
+ KconfigFormat (if-blank):add a blank line before 'endif'
+File:zephyr/modules/Kconfig.mcuboot
+Line:369
+Column:1
+ KconfigFormat (if-blank):add a blank line after 'if'
+File:zephyr/modules/Kconfig.mcuboot
+Line:411
+Column:1
+ KconfigFormat (if-blank):add a blank line before 'endif'
+File:zephyr/modules/Kconfig.mcuboot
+Line:415
+Column:1
+ KconfigFormat (if-blank):add a blank line before 'endif'
+File:zephyr/modules/Kconfig.mcuboot
+Line:432
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/Kconfig.nuvoton
+Line:29
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:30
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:31
+Column:1
+ KconfigFormat (help-indent):help text must be indented with one tab plus two extra spaces
+File:zephyr/modules/Kconfig.nuvoton
+Line:32
+Column:1
+ KconfigFormat (help-indent):help text must be indented with one tab plus two extra spaces
+File:zephyr/modules/Kconfig.nuvoton
+Line:33
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/Kconfig.nuvoton
+Line:34
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:35
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:36
+Column:1
+ KconfigFormat (help-indent):help text must be indented with one tab plus two extra spaces
+File:zephyr/modules/Kconfig.nuvoton
+Line:37
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/Kconfig.nuvoton
+Line:38
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:39
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:40
+Column:1
+ KconfigFormat (help-indent):help text must be indented with one tab plus two extra spaces
+File:zephyr/modules/Kconfig.nuvoton
+Line:41
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/Kconfig.nuvoton
+Line:42
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:43
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:44
+Column:1
+ KconfigFormat (help-indent):help text must be indented with one tab plus two extra spaces
+File:zephyr/modules/Kconfig.nuvoton
+Line:45
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/Kconfig.nuvoton
+Line:46
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:47
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:48
+Column:1
+ KconfigFormat (help-indent):help text must be indented with one tab plus two extra spaces
+File:zephyr/modules/Kconfig.nuvoton
+Line:49
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/Kconfig.nuvoton
+Line:50
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:51
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:52
+Column:1
+ KconfigFormat (help-indent):help text must be indented with one tab plus two extra spaces
+File:zephyr/modules/Kconfig.nuvoton
+Line:53
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/Kconfig.nuvoton
+Line:54
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:55
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:56
+Column:1
+ KconfigFormat (help-indent):help text must be indented with one tab plus two extra spaces
+File:zephyr/modules/Kconfig.nuvoton
+Line:57
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/Kconfig.nuvoton
+Line:58
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:59
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:60
+Column:1
+ KconfigFormat (help-indent):help text must be indented with one tab plus two extra spaces
+File:zephyr/modules/Kconfig.nuvoton
+Line:61
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/Kconfig.nuvoton
+Line:62
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:63
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:64
+Column:1
+ KconfigFormat (help-indent):help text must be indented with one tab plus two extra spaces
+File:zephyr/modules/Kconfig.nuvoton
+Line:65
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/Kconfig.nuvoton
+Line:66
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:67
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:68
+Column:1
+ KconfigFormat (help-indent):help text must be indented with one tab plus two extra spaces
+File:zephyr/modules/Kconfig.nuvoton
+Line:69
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/Kconfig.nuvoton
+Line:70
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:71
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:72
+Column:1
+ KconfigFormat (help-indent):help text must be indented with one tab plus two extra spaces
+File:zephyr/modules/Kconfig.nuvoton
+Line:73
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/Kconfig.nuvoton
+Line:74
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:75
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:76
+Column:1
+ KconfigFormat (help-indent):help text must be indented with one tab plus two extra spaces
+File:zephyr/modules/Kconfig.nuvoton
+Line:77
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/Kconfig.nuvoton
+Line:78
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:79
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:80
+Column:1
+ KconfigFormat (help-indent):help text must be indented with one tab plus two extra spaces
+File:zephyr/modules/Kconfig.nuvoton
+Line:81
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/Kconfig.nuvoton
+Line:82
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:83
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/Kconfig.nuvoton
+Line:84
+Column:1
+ KconfigFormat (help-indent):help text must be indented with one tab plus two extra spaces
+File:zephyr/modules/Kconfig.nuvoton
+Line:85
+Column:1
+ KconfigFormat (if-blank):add a blank line before 'endif'
+File:zephyr/modules/Kconfig.open-amp
+Line:40
+Column:1
+ KconfigFormat (if-blank):add a blank line after 'if'
+File:zephyr/modules/Kconfig.sysbuild
+Line:26
+Column:1
+ KconfigFormat (if-blank):add a blank line before 'endif'
+File:zephyr/modules/Kconfig.sysbuild
+Line:28
+Column:1
+ KconfigFormat (comment-space):add a space after '#' in comments
+File:zephyr/modules/acpica/Kconfig
+Line:17
+Column:7
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/cmsis-dsp/Kconfig
+Line:15
+Column:1
+ KconfigFormat (comment-space):add a space after '#' in comments
+File:zephyr/modules/cmsis-dsp/Kconfig
+Line:323
+Column:7
+ KconfigFormat (comment-space):add a space after '#' in comments
+File:zephyr/modules/cmsis-nn/Kconfig
+Line:91
+Column:7
+ KconfigFormat (line-too-long):line is 107 columns, over the 100 column limit
+File:zephyr/modules/hal_ambiq/Kconfig.hal
+Line:9
+Column:101
+ KconfigFormat (if-blank):add a blank line after 'if'
+File:zephyr/modules/hal_ethos_u/Kconfig
+Line:12
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/hal_ethos_u/Kconfig
+Line:21
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/hal_ethos_u/Kconfig
+Line:23
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/hal_ethos_u/Kconfig
+Line:25
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/hal_ethos_u/Kconfig
+Line:27
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/hal_ethos_u/Kconfig
+Line:29
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/hal_ethos_u/Kconfig
+Line:31
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/hal_ethos_u/Kconfig
+Line:33
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/hal_ethos_u/Kconfig
+Line:35
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/hal_ethos_u/Kconfig
+Line:37
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/hal_ethos_u/Kconfig
+Line:39
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/hal_ethos_u/Kconfig
+Line:41
+Column:1
+ KconfigFormat (help-indent):help text must be indented with one tab plus two extra spaces
+File:zephyr/modules/hal_gigadevice/Kconfig
+Line:131
+Column:1
+ KconfigFormat (line-too-long):line is 111 columns, over the 100 column limit
+File:zephyr/modules/hal_infineon/Kconfig
+Line:10
+Column:101
+ KconfigFormat (line-too-long):line is 105 columns, over the 100 column limit
+File:zephyr/modules/hal_infineon/Kconfig
+Line:57
+Column:101
+ KconfigFormat (line-too-long):line is 116 columns, over the 100 column limit
+File:zephyr/modules/hal_infineon/Kconfig
+Line:154
+Column:101
+ KconfigFormat (line-too-long):line is 116 columns, over the 100 column limit
+File:zephyr/modules/hal_nordic/Kconfig
+Line:232
+Column:101
+ KconfigFormat (line-too-long):line is 102 columns, over the 100 column limit
+File:zephyr/modules/hal_nordic/Kconfig
+Line:241
+Column:101
+ KconfigFormat (line-too-long):line is 102 columns, over the 100 column limit
+File:zephyr/modules/hal_nordic/Kconfig
+Line:242
+Column:101
+ KconfigFormat (line-too-long):line is 101 columns, over the 100 column limit
+File:zephyr/modules/hal_nordic/Kconfig
+Line:244
+Column:101
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/hal_nordic/nrfs/Kconfig
+Line:58
+Column:1
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/hal_nordic/nrfs/Kconfig
+Line:59
+Column:1
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/hal_nordic/nrfs/Kconfig
+Line:60
+Column:1
+ KconfigFormat (if-blank):add a blank line before 'if'
+File:zephyr/modules/hal_nordic/nrfs/Kconfig
+Line:163
+Column:1
+ KconfigFormat (if-blank):add a blank line after 'if'
+File:zephyr/modules/hal_nordic/nrfs/Kconfig
+Line:163
+Column:1
+ KconfigFormat (if-blank):add a blank line before 'endif'
+File:zephyr/modules/hal_nordic/nrfs/Kconfig
+Line:165
+Column:1
+ KconfigFormat (if-blank):add a blank line after 'endif'
+File:zephyr/modules/hal_nordic/nrfs/Kconfig
+Line:167
+Column:1
+ KconfigFormat (blank-lines):remove consecutive blank lines
+File:zephyr/modules/hal_nordic/nrfs/backends/Kconfig
+Line:4
+Column:1
+ KconfigFormat (blank-lines):remove consecutive blank lines
+File:zephyr/modules/hal_nxp/Kconfig
+Line:7
+Column:1
+ KconfigFormat (if-blank):add a blank line after 'if'
+File:zephyr/modules/hal_realtek/Kconfig
+Line:16
+Column:1
+ KconfigFormat (if-blank):add a blank line before 'endif'
+File:zephyr/modules/hal_realtek/Kconfig
+Line:18
+Column:1
+ KconfigFormat (if-blank):add a blank line after 'if'
+File:zephyr/modules/hal_realtek/Kconfig
+Line:20
+Column:1
+ KconfigFormat (if-blank):add a blank line before 'endif'
+File:zephyr/modules/hal_realtek/Kconfig
+Line:22
+Column:1
+ KconfigFormat (if-blank):add a blank line after 'if'
+File:zephyr/modules/hal_realtek/Kconfig
+Line:24
+Column:1
+ KconfigFormat (if-blank):add a blank line before 'endif'
+File:zephyr/modules/hal_realtek/Kconfig
+Line:26
+Column:1
+ KconfigFormat (if-blank):add a blank line after 'if'
+File:zephyr/modules/hostap/Kconfig
+Line:45
+Column:1
+ KconfigFormat (if-blank):add a blank line before 'endif'
+File:zephyr/modules/hostap/Kconfig
+Line:55
+Column:1
+ KconfigFormat (if-blank):add a blank line after 'if'
+File:zephyr/modules/hostap/Kconfig
+Line:57
+Column:1
+ KconfigFormat (if-blank):add a blank line before 'endif'
+File:zephyr/modules/hostap/Kconfig
+Line:66
+Column:1
+ KconfigFormat (blank-lines):remove consecutive blank lines
+File:zephyr/modules/hostap/Kconfig
+Line:68
+Column:1
+ KconfigFormat (if-blank):add a blank line after 'if'
+File:zephyr/modules/hostap/Kconfig
+Line:130
+Column:1
+ KconfigFormat (if-blank):add a blank line before 'endif'
+File:zephyr/modules/hostap/Kconfig
+Line:137
+Column:1
+ KconfigFormat (if-blank):add a blank line before 'endif'
+File:zephyr/modules/hostap/Kconfig
+Line:166
+Column:1
+ KconfigFormat (if-blank):add a blank line after 'if'
+File:zephyr/modules/hostap/Kconfig
+Line:307
+Column:1
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/hostap/Kconfig
+Line:408
+Column:1
+ KconfigFormat (if-blank):add a blank line after 'if'
+File:zephyr/modules/hostap/Kconfig
+Line:470
+Column:1
+ KconfigFormat (blank-lines):remove consecutive blank lines
+File:zephyr/modules/hostap/Kconfig
+Line:516
+Column:1
+ KconfigFormat (if-blank):add a blank line after 'if'
+File:zephyr/modules/hostap/Kconfig
+Line:550
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/hostap/Kconfig
+Line:551
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/hostap/Kconfig
+Line:552
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/hostap/Kconfig
+Line:553
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/hostap/Kconfig
+Line:554
+Column:1
+ KconfigFormat (if-blank):add a blank line before 'endif'
+File:zephyr/modules/hostap/Kconfig
+Line:555
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/lvgl/Kconfig
+Line:87
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/lvgl/Kconfig
+Line:88
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/lvgl/Kconfig
+Line:89
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/lvgl/Kconfig
+Line:90
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/lvgl/Kconfig
+Line:91
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/lvgl/Kconfig
+Line:92
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/lvgl/Kconfig
+Line:93
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/lvgl/Kconfig
+Line:94
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/lvgl/Kconfig
+Line:95
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/lvgl/Kconfig
+Line:96
+Column:1
+ KconfigFormat (blank-lines):remove consecutive blank lines
+File:zephyr/modules/lvgl/Kconfig
+Line:234
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/lvgl/Kconfig.memory
+Line:25
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/lvgl/Kconfig.memory
+Line:29
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/lvgl/Kconfig.memory
+Line:31
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/lvgl/Kconfig.memory
+Line:32
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/lvgl/Kconfig.memory
+Line:33
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/lvgl/Kconfig.memory
+Line:34
+Column:1
+ KconfigFormat (help-indent):help text must be indented with one tab plus two extra spaces
+File:zephyr/modules/lvgl/Kconfig.memory
+Line:35
+Column:1
+ KconfigFormat (line-too-long):line is 135 columns, over the 100 column limit
+File:zephyr/modules/mbedtls/Kconfig
+Line:73
+Column:101
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/mbedtls/Kconfig.psa.logic
+Line:40
+Column:1
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/mbedtls/Kconfig.psa.logic
+Line:41
+Column:1
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/mbedtls/Kconfig.psa.logic
+Line:42
+Column:1
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/mbedtls/Kconfig.psa.logic
+Line:48
+Column:1
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/mbedtls/Kconfig.psa.logic
+Line:49
+Column:1
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/mbedtls/Kconfig.psa.logic
+Line:55
+Column:1
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/mbedtls/Kconfig.psa.logic
+Line:56
+Column:1
+ KconfigFormat (line-too-long):line is 101 columns, over the 100 column limit
+File:zephyr/modules/mbedtls/Kconfig.tf-psa-crypto
+Line:173
+Column:101
+ KconfigFormat (line-too-long):line is 133 columns, over the 100 column limit
+File:zephyr/modules/mbedtls/Kconfig.tf-psa-crypto
+Line:216
+Column:101
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/mbedtls/Kconfig.tf-psa-crypto
+Line:284
+Column:1
+ KconfigFormat (line-too-long):line is 178 columns, over the 100 column limit
+File:zephyr/modules/mbedtls/Kconfig.tf-psa-crypto
+Line:377
+Column:101
+ KconfigFormat (line-too-long):line is 117 columns, over the 100 column limit
+File:zephyr/modules/mbedtls/Kconfig.tf-psa-crypto
+Line:445
+Column:101
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/nrf_wifi/bus/Kconfig
+Line:16
+Column:1
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/nrf_wifi/bus/Kconfig
+Line:17
+Column:1
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/nrf_wifi/bus/Kconfig
+Line:22
+Column:1
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/nrf_wifi/bus/Kconfig
+Line:23
+Column:1
+ KconfigFormat (line-too-long):line is 120 columns, over the 100 column limit
+File:zephyr/modules/openthread/Kconfig
+Line:125
+Column:101
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/openthread/Kconfig
+Line:199
+Column:1
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/openthread/Kconfig
+Line:203
+Column:1
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/openthread/Kconfig
+Line:227
+Column:1
+ KconfigFormat (line-too-long):line is 112 columns, over the 100 column limit
+File:zephyr/modules/openthread/Kconfig
+Line:411
+Column:101
+ KconfigFormat (line-too-long):line is 107 columns, over the 100 column limit
+File:zephyr/modules/openthread/Kconfig
+Line:423
+Column:101
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/openthread/Kconfig.features
+Line:14
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/openthread/Kconfig.features
+Line:16
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/openthread/Kconfig.features
+Line:18
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/openthread/Kconfig.features
+Line:20
+Column:1
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/openthread/Kconfig.features
+Line:130
+Column:1
+ KconfigFormat (cont-indent):use tabs only on continuation lines, not spaces
+File:zephyr/modules/openthread/Kconfig.features
+Line:131
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/openthread/Kconfig.thread
+Line:49
+Column:1
+ KconfigFormat (line-too-long):line is 107 columns, over the 100 column limit
+File:zephyr/modules/openthread/Kconfig.thread
+Line:98
+Column:101
+ KconfigFormat (line-too-long):line is 106 columns, over the 100 column limit
+File:zephyr/modules/openthread/Kconfig.thread
+Line:104
+Column:101
+ KconfigFormat (line-too-long):line is 107 columns, over the 100 column limit
+File:zephyr/modules/openthread/Kconfig.thread
+Line:111
+Column:101
+ KconfigFormat (line-too-long):line is 103 columns, over the 100 column limit
+File:zephyr/modules/openthread/Kconfig.thread
+Line:285
+Column:101
+ KconfigFormat (help-indent):help text must be indented with one tab plus two extra spaces
+File:zephyr/modules/segger/Kconfig
+Line:118
+Column:1
+ KconfigFormat (help-indent):help text must be indented with one tab plus two extra spaces
+File:zephyr/modules/segger/Kconfig
+Line:119
+Column:1
+ KconfigFormat (if-blank):add a blank line after 'if'
+File:zephyr/modules/trusted-firmware-m/Kconfig
+Line:9
+Column:1
+ KconfigFormat (if-blank):add a blank line before 'endif'
+File:zephyr/modules/trusted-firmware-m/Kconfig
+Line:13
+Column:1
+ KconfigFormat (line-too-long):line is 102 columns, over the 100 column limit
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm
+Line:117
+Column:101
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm
+Line:476
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm
+Line:477
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm
+Line:478
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm
+Line:479
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm
+Line:480
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm
+Line:481
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm
+Line:482
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm
+Line:483
+Column:1
+ KconfigFormat (over-indent):Kconfig entries must start at column 0
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm
+Line:484
+Column:1
+ KconfigFormat (over-indent):use a single tab to indent properties
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm
+Line:485
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm
+Line:510
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm
+Line:512
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm
+Line:514
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm
+Line:516
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm.partitions
+Line:81
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm.partitions
+Line:83
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm.partitions
+Line:85
+Column:1
+ KconfigFormat (decl-blank):add a blank line before this declaration
+File:zephyr/modules/trusted-firmware-m/Kconfig.tfm.partitions
+Line:87
+Column:1
+ KconfigFormat (line-too-long):line is 101 columns, over the 100 column limit
+File:zephyr/samples/modules/tflite-micro/tflm_ethosu/Kconfig
+Line:32
+Column:101
+ KconfigFormat (line-too-long):line is 146 columns, over the 100 column limit
+File:zephyr/share/sysbuild/images/bootloader/Kconfig
+Line:220
+Column:101

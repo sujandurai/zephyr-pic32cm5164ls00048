@@ -1,0 +1,13 @@
+See https://docs.zephyrproject.org/latest/build/kconfig/tips.html for more details.
+
+ Found references to undefined Kconfig symbols. If any of these are false
+positives, then add them to SysbuildKconfigCheck.UNDEF_KCONFIG_ALLOWLIST.
+
+If the reference is for a comment like /* CONFIG_FOO_* */ (or
+/* CONFIG_FOO_*_... */), then please use exactly that form (with the '*'). The
+CI check knows not to flag it.
+
+More generally, a reference followed by $, @, {, (, ., *, or ## will never be
+flagged.
+
+SB_CONFIG_MCUBOOT_MODE_SWAP_WITHOUT_SCRATCH   zephyr/doc/releases/migration-guide-4.1.rst:31

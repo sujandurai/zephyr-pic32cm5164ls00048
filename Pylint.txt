@@ -1,0 +1,50 @@
+See https://www.pylint.org/ for more details
+
+ W0012:Unknown option value for 'disable', expected a valid pylint message and got 'g-bad-import-order' (unknown-option-value)
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/data_augmentation.py
+Line:16
+Column:0
+ W0012:Unknown option value for 'disable', expected a valid pylint message and got 'g-bad-import-order' (unknown-option-value)
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/data_augmentation_test.py
+Line:16
+Column:0
+ W0012:Unknown option value for 'disable', expected a valid pylint message and got 'g-bad-import-order' (unknown-option-value)
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/data_load.py
+Line:16
+Column:0
+ R0022:Useless option value for 'disable', 'no-self-use' was moved to an optional extension, see https://pylint.readthedocs.io/en/latest/whatsnew/2/2.14/summary.html#removed-checkers. (useless-option-value)
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/data_load.py
+Line:50
+Column:0
+ R0022:Useless option value for 'disable', 'no-self-use' was moved to an optional extension, see https://pylint.readthedocs.io/en/latest/whatsnew/2/2.14/summary.html#removed-checkers. (useless-option-value)
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/data_load.py
+Line:66
+Column:0
+ W0012:Unknown option value for 'disable', expected a valid pylint message and got 'g-bad-import-order' (unknown-option-value)
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/data_load_test.py
+Line:16
+Column:0
+ W0012:Unknown option value for 'disable', expected a valid pylint message and got 'g-missing-super-call' (unknown-option-value)
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/data_load_test.py
+Line:32
+Column:0
+ W0012:Unknown option value for 'disable', expected a valid pylint message and got 'g-missing-super-call' (unknown-option-value)
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/data_prepare_test.py
+Line:34
+Column:0
+ W0012:Unknown option value for 'disable', expected a valid pylint message and got 'g-missing-super-call' (unknown-option-value)
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/data_split_person_test.py
+Line:30
+Column:0
+ W0012:Unknown option value for 'disable', expected a valid pylint message and got 'g-missing-super-call' (unknown-option-value)
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/data_split_test.py
+Line:31
+Column:0
+ W0012:Unknown option value for 'disable', expected a valid pylint message and got 'g-bad-import-order' (unknown-option-value)
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/train.py
+Line:16
+Column:0
+ W0012:Unknown option value for 'disable', expected a valid pylint message and got 'g-missing-super-call' (unknown-option-value)
+File:zephyr/samples/modules/tflite-micro/magic_wand/train/train_test.py
+Line:35
+Column:0

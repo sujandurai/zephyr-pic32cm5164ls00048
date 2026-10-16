@@ -16,17 +16,25 @@
 
 /* scheduling priority used by each thread */
 #define PRIORITY 7
+#define PRIORITY1 1
 
 #define LED0_NODE DT_ALIAS(led0)
-#define LED1_NODE DT_ALIAS(led1)
+//#define LED1_NODE DT_ALIAS(led1)
 
 #if !DT_NODE_HAS_STATUS_OKAY(LED0_NODE)
 #error "Unsupported board: led0 devicetree alias is not defined"
 #endif
 
-#if !DT_NODE_HAS_STATUS_OKAY(LED1_NODE)
+volatile uint64_t global; 
+
+struct k_sem my_sem;
+
+k_sem_init(&my_sem, 0, 1);
+
+int count =0;
+/*#if !DT_NODE_HAS_STATUS_OKAY(LED1_NODE)
 #error "Unsupported board: led1 devicetree alias is not defined"
-#endif
+#endif*/
 
 struct printk_data_t {
 	void *fifo_reserved; /* 1st word reserved for use by fifo */
@@ -46,10 +54,10 @@ static const struct led led0 = {
 	.num = 0,
 };
 
-static const struct led led1 = {
+/*static const struct led led1 = {
 	.spec = GPIO_DT_SPEC_GET_OR(LED1_NODE, gpios, {0}),
 	.num = 1,
-};
+};*/
 
 void blink(const struct led *led, uint32_t sleep_ms, uint32_t id)
 {
@@ -89,28 +97,43 @@ void blink(const struct led *led, uint32_t sleep_ms, uint32_t id)
 
 void blink0(void)
 {
-	blink(&led0, 100, 0);
+	//blink(&led0, 100, 0);
+	
+	while(1)
+	{
+
+		global++;
+		printk("upding value %llu\n",global);
+		k_sem_give(&my_sem);
+	}
 }
 
-void blink1(void)
+/*void blink1(void)
 {
 	blink(&led1, 1000, 1);
-}
+}*/
 
 void uart_out(void)
 {
 	while (1) {
-		struct printk_data_t *rx_data = k_fifo_get(&printk_fifo,
-							   K_FOREVER);
-		printk("Toggled led%d; counter=%d\n",
-		       rx_data->led, rx_data->cnt);
-		k_free(rx_data);
+		//struct printk_data_t *rx_data = k_fifo_get(&printk_fifo,
+		//					   K_FOREVER);
+		//printk("Toggled led%d; counter=%d\n",
+		 //      rx_data->led, rx_data->cnt);
+		//k_free(rx_data);
+		//printk("uart\n");
+		if(k_sem_take(&my_sem, K_FOREVER) != 0) {
+		printk("updated %llu\n",global);}
+		
+		else
+		k_msleep(10);
 	}
 }
 
+
 K_THREAD_DEFINE(blink0_id, STACKSIZE, blink0, NULL, NULL, NULL,
 		PRIORITY, 0, 0);
-K_THREAD_DEFINE(blink1_id, STACKSIZE, blink1, NULL, NULL, NULL,
-		PRIORITY, 0, 0);
+/*K_THREAD_DEFINE(blink1_id, STACKSIZE, blink1, NULL, NULL, NULL,
+	PRIORITY1, 0, 0);*/
 K_THREAD_DEFINE(uart_out_id, STACKSIZE, uart_out, NULL, NULL, NULL,
-		PRIORITY, 0, 0);
+		PRIORITY1, 0, 0);

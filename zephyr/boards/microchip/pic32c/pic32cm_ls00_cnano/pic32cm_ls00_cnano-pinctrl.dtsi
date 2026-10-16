@@ -3,28 +3,51 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-#include <dt-bindings/pic32c/pic32cm_ls/common/mchp_pinctrl_pinmux_pic32c.h>
-
-#ifndef MCHP_PINMUX_PB08_SERCOM3_PAD0
-#define MCHP_PINMUX_PB08_SERCOM3_PAD0 MCHP_PINMUX(b, 8, d, periph)
-#endif
-
-#ifndef MCHP_PINMUX_PB09_SERCOM3_PAD1
-#define MCHP_PINMUX_PB09_SERCOM3_PAD1 MCHP_PINMUX(b, 9, d, periph)
-#endif
+#include <dt-bindings/pic32c/pic32cm_ls/pic32cm_ls00/pic32cm5164ls00048-pinctrl.h>
 
 &pinctrl {
 	sercom0_uart_default: sercom0_uart_default {
 		group1 {
-			pinmux = <MCHP_PINMUX_PA22_SERCOM0_PAD0>,
-				 <MCHP_PINMUX_PA23_SERCOM0_PAD1>;
+			pinmux = <PA22C_SERCOM0_PAD0>,
+				 <PA23C_SERCOM0_PAD1>;
 		};
 	};
 	
+	sercom1_i2c_default: sercom1_i2c_default {
+		group1 {
+			pinmux = <PA16C_SERCOM1_PAD0>,
+				 <PA17C_SERCOM1_PAD1>;
+		};
+	};
+
 	sercom3_uart_default: sercom3_uart_default {
 		group1 {
-			pinmux = <MCHP_PINMUX_PB08_SERCOM3_PAD0>,
-				 <MCHP_PINMUX_PB09_SERCOM3_PAD1>;
+			pinmux = <PB8D_SERCOM3_PAD0>,
+				 <PB9D_SERCOM3_PAD1>;
+		};
+	};
+
+	sercom2_spi_default: sercom2_spi_default {
+		group1 {
+			pinmux = <PA12C_SERCOM2_PAD0>,  /* MOSI (PA12, function C) */
+				 <PA13C_SERCOM2_PAD1>;  /* SCK  (PA13, function C) */
+		};
+		group2 {
+			pinmux = <PA11D_SERCOM2_PAD3>;  /* MISO (PA11, function D) */
+			input-enable;
+		};
+	};
+
+	adc0_default: adc0_default {
+		group1 {
+			pinmux = <PA3B_ADC_AIN1>; /* PA03 is ADC AIN[1] */
+		};
+	};
+
+	dac_default: dac_default {
+		group1 {
+			pinmux = <PA2B_DAC_VOUT0>,  /* DAC VOUT[0] on PA02 */
+				 <MCHP_PINMUX(a, 5, b, periph)>;  /* OPAMP OAPOS2 / AIN3 on PA05 */
 		};
 	};
 };
