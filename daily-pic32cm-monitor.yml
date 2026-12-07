@@ -1,0 +1,42 @@
+name: Daily PIC32CM Zephyr monitor
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 9 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out this repository
+        uses: actions/checkout@v4
+
+      - name: Send test report
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: smtp.gmail.com
+          server_port: 465
+          secure: true
+          username: ${{ secrets.GMAIL_USERNAME }}
+          password: ${{ secrets.GMAIL_APP_PASSWORD }}
+          subject: "PIC32CM / Zephyr Monitoring: Test report"
+          to: sujand.ec24@bitsathy.ac.in
+          from: ${{ secrets.GMAIL_USERNAME }}
+          body: |
+            Hi Sujan,
+
+            This is a test report from your daily PIC32CM / Zephyr monitoring workflow.
+
+            Monitored repository: zephyrproject-rtos/zephyr
+            Keywords:
+            - PIC32CM5164LS00048
+            - PIC32CM LS00
+            - PIC32CM LS0
+            - PIC32CM LE/LS
+
+            Regards,
+            Automated PIC32CM Monitoring
